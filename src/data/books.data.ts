@@ -35,6 +35,8 @@ export interface Edition {
   asin?: string;
   /** Amazon marketplace for this edition. Defaults to the US storefront. */
   marketplace?: 'com' | 'es' | 'fr';
+  /** Format of the linked Kindle edition, when explicitly identified. */
+  format?: 'kindle';
   /** Cover image for this language (self-hosted path or absolute URL). Absent →
    *  falls back to the English cover. */
   cover?: string;
@@ -270,7 +272,7 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972995', cover: '/covers/tower-touched-sky-en.webp' },
-      es: { asin: 'B0HHW37V6W', cover: '/covers/tower-touched-sky-es.webp' },
+      es: { asin: 'B0HHW37V6W', marketplace: 'es', format: 'kindle', cover: '/covers/tower-touched-sky-es.webp' },
       fr: { asin: 'B0HG3G7MNQ', cover: '/covers/tower-touched-sky-fr.webp' },
     },
     title: {

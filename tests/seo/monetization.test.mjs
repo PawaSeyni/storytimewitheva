@@ -67,6 +67,17 @@ test('CTA states — a coming-soon book shows no Buy link; a published book show
   }
 });
 
+test('the Spanish Tower detail and catalog links identify the Amazon.es Kindle edition', () => {
+  const detail = read('/es/books/tower-touched-sky');
+  const catalog = read('/es/books');
+  const buyGroup = detail.split('data-cta="buy"')[1]?.split('</div>')[0];
+  const kindleLink = /<a\b[^>]*href="https:\/\/www\.amazon\.es\/dp\/B0HHW37V6W"[^>]*>[^<]*\(Kindle\)<\/a>/;
+  assert.match(buyGroup ?? '', kindleLink);
+  assert.match(catalog, kindleLink);
+  assert.doesNotMatch(buyGroup ?? '', /Tapa blanda/);
+  assert.match(detail, /"bookFormat":"https:\/\/schema\.org\/EBook"/);
+});
+
 test('related books — links are localized, resolve to prerendered pages, never self, never duplicated (S5-016)', () => {
   for (const [, prefix] of Object.entries(LOCALES)) for (const b of books) {
     const h = read(`${prefix}/books/${b.id}`);
