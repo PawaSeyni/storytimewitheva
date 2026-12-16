@@ -33,7 +33,7 @@ test('security — React pages have no inline event handlers (CSP could drop uns
 });
 
 test('security — external hosts on pages are exactly the inventoried ones', () => {
-  const allowed = new Set(['storytimewitheva.com', 'www.amazon.com', 'm.media-amazon.com', 'plausible.io', 'schema.org', 'www.w3.org', 'www.instagram.com', 'www.tiktok.com', 'www.threads.com', 'www.pinterest.com', 'www.youtube.com', 'www.facebook.com', 'fonts.googleapis.com']);
+  const allowed = new Set(['storytimewitheva.com', 'www.amazon.com', 'www.amazon.es', 'm.media-amazon.com', 'plausible.io', 'schema.org', 'www.w3.org', 'www.instagram.com', 'www.tiktok.com', 'www.threads.com', 'www.pinterest.com', 'www.youtube.com', 'www.facebook.com', 'fonts.googleapis.com']);
   const seen = new Set();
   for (const f of pages) for (const m of readFileSync(f, 'utf8').matchAll(/https?:\/\/([a-zA-Z0-9.-]+)/g)) seen.add(m[1]);
   const extra = [...seen].filter((h) => !allowed.has(h) && !h.endsWith('.netlify.app'));

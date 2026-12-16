@@ -52,14 +52,14 @@ export const isComingSoon = (b: { status?: string }): boolean => b.status === 'c
 function localize(book: Book, lang: Language): LocalizedBook {
   const en = book.editions.en;
   const ed = book.editions[lang] ?? en;
-  const asin = ed.asin ?? en.asin;
+  const { asin, marketplace } = ed.asin ? ed : en;
   return {
     id: book.id,
     coverImage: ed.cover ?? en.cover ?? '',
     ageRange: book.ageRange,
     themeIds: book.themeIds,
     languages: ALL_LANGUAGES,
-    amazonUrl: asin ? dp(asin) : AMAZON_AUTHOR_URL,
+    amazonUrl: asin ? dp(asin, marketplace) : AMAZON_AUTHOR_URL,
     editionLang: book.editions[lang]?.asin ? lang : 'en',
     featured: book.featured,
     status: book.status,

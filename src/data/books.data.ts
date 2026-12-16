@@ -33,6 +33,8 @@ export interface Edition {
   /** ASIN of this language's own Amazon product, if it has one. Absent → the Buy
    *  CTA for this language falls back to the English edition. */
   asin?: string;
+  /** Amazon marketplace for this edition. Defaults to the US storefront. */
+  marketplace?: 'com' | 'es';
   /** Cover image for this language (self-hosted path or absolute URL). Absent →
    *  falls back to the English cover. */
   cover?: string;
@@ -992,7 +994,7 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972979', cover: '/covers/cloud-collector-en.webp' },
-      es: { asin: 'B0GX32FKCB', cover: '/covers/cloud-collector-es.webp' },
+      es: { asin: 'B0HHY3VBL5', marketplace: 'es', cover: '/covers/cloud-collector-es.webp' },
       fr: { asin: '1996972987', cover: '/covers/cloud-collector-fr.webp' },
     },
     title: {
