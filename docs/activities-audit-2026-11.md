@@ -619,3 +619,7 @@ All 20 English covers had been redesigned on KDP (brighter art and new title let
 - *A Little Boat's Big Wish* now has a local cover instead of a stale Amazon image id; it gets a printable spot, and its three pins (P-154 ES, P-155 FR, P-175 EN, which all use the English cover) now have images (SW-003 closed).
 - The 19 English kit pins (P-156 to P-174) were re-rendered with the new covers. Spanish and French covers and pins are unchanged.
 - The printable spots were recropped from the new covers by `scripts/make-spots.py`, which keeps one crop box per book so the next cover change is a re-run.
+
+### Pass 27: dependency review (SW-027)
+
+CI's audit gate started failing on 15 December for every PR: two new advisories, `cross-spawn` (critical, via ESLint) and `ws` (high, via Puppeteer, used only to prerender), neither shipped to the site. `npm audit fix` (no `--force`) moved them to patched versions within their ranges (cross-spawn 7.1.2, ws 8.23.3) along with the ESLint toolchain; `npm audit` now reports **0 vulnerabilities**. The 8 picomatch/vite allowlist entries, due for review on 18 December, no longer match anything and were removed, so `audit-allowlist.json` is empty. Lint, typecheck, 322 tests, build, 399 SEO tests, budgets and the secrets scan all pass on the new lockfile.
