@@ -55,8 +55,9 @@ const T = {
 const OFFERS = {
   'bilingual-flashcards': {
     image: '/previews/bilingual-flashcards.webp',
-    headline: { es: '30 tarjetas en 3 idiomas', fr: '30 cartes en 3 langues' },
+    headline: { en: '30 cards in 3 languages', es: '30 tarjetas en 3 idiomas', fr: '30 cartes en 3 langues' },
     items: {
+      en: ['Animals, colours and numbers', 'English, Spanish and French on every card', 'Print, cut, done'],
       es: ['Animales, colores y números', 'Español, inglés y francés en cada tarjeta', 'Imprimir, recortar, listo'],
       fr: ['Animaux, couleurs et chiffres', 'Français, anglais et espagnol sur chaque carte', 'Imprimer, découper, terminé'],
     },
@@ -70,7 +71,17 @@ const OFFERS = {
     },
   },
 };
-const P121 = { fr: 'Pour la classe ou la maison' }; // P-121's own overlay line (classroom angle; was P-139)
+// Per-pin subheading under the headline (the pin's angle), from the pin's own draft.
+const LEADS = {
+  'P-121': 'Pour la classe ou la maison', // classroom angle (was P-139)
+  // Flashcards pins, December 2026 (docs/marketing/FLASHCARDS_PINS_2026-12.md)
+  'P-176': 'Para jugar en casa, sin pantallas',
+  'P-177': 'For the classroom or home',
+  'P-178': 'Trois langues, un jeu de cartes',
+  'P-179': 'Inglés y francés jugando',
+  'P-180': 'A screen-free word game',
+  'P-181': 'Anglais et espagnol en jouant',
+};
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 // Inlined as data URIs: a page set with setContent cannot load file:// URLs.
@@ -136,7 +147,7 @@ for (const p of pins) {
   } else {
     const slug = p['Lead magnet (slug)']; const o = OFFERS[slug];
     if (!o || !o.headline[lang]) { skipped.push(`${id}: no offer layout for ${slug} ${lang}`); continue; }
-    html = page({ pill: T.lmPill[lang], imageUrl: fileUrl(o.image), imageShape: 'contain', title: o.headline[lang], lead: id === 'P-121' ? P121[lang] : '', items: o.items[lang], footLine: T.sent[lang] });
+    html = page({ pill: T.lmPill[lang], imageUrl: fileUrl(o.image), imageShape: 'contain', title: o.headline[lang], lead: LEADS[id] || '', items: o.items[lang], footLine: T.sent[lang] });
     out = `pins/${id}_lm_${slug}_${lang}.jpg`;
   }
   await page1.setContent(html, { waitUntil: 'load' });
