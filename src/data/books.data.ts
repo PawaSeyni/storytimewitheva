@@ -35,8 +35,8 @@ export interface Edition {
   asin?: string;
   /** Amazon marketplace for this edition. Defaults to the US storefront. */
   marketplace?: 'com' | 'es' | 'fr';
-  /** Format of the linked Kindle edition, when explicitly identified. */
-  format?: 'kindle';
+  /** Format of the linked edition, when explicitly identified. */
+  format?: 'kindle' | 'paperback';
   /** Cover image for this language (self-hosted path or absolute URL). Absent →
    *  falls back to the English cover. */
   cover?: string;
@@ -273,7 +273,7 @@ export const books: Book[] = [
     editions: {
       en: { asin: '1996972995', cover: '/covers/tower-touched-sky-en.webp' },
       es: { asin: 'B0HHW37V6W', marketplace: 'es', format: 'kindle', cover: '/covers/tower-touched-sky-es.webp' },
-      fr: { asin: 'B0HG3G7MNQ', cover: '/covers/tower-touched-sky-fr.webp' },
+      fr: { asin: 'B0HG3G7MNQ', marketplace: 'fr', format: 'paperback', cover: '/covers/tower-touched-sky-fr.webp' },
     },
     title: {
       en: 'The Tower That Touched the Sky',

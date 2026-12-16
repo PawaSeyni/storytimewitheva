@@ -296,7 +296,9 @@ export default function BookDetail() {
                 )}
                 <div role="group" aria-label={t.buyGroup} ref={buyRef} data-cta="buy">
                 <p className="text-sm text-gray-500 mb-3">
-                  {book.editionFormat === 'kindle' ? '📱 Kindle' : `📖 ${t.paperback} · 📱 ${t.ebook}`} · {t.priceNote}
+                  {book.editionFormatLabel
+                    ? `${book.editionFormat === 'kindle' ? '📱' : '📖'} ${book.editionFormatLabel}`
+                    : `📖 ${t.paperback} · 📱 ${t.ebook}`} · {t.priceNote}
                 </p>
                 <a
                   href={book.amazonUrl}
@@ -305,7 +307,7 @@ export default function BookDetail() {
                   onClick={() => track('Purchase Click', { book: book.id, destination: 'amazon', placement: 'detail', edition: book.editionLang, ...ctaExperiment.conversionProps() })}
                   className="inline-block w-full sm:w-auto text-center py-3 px-8 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full shadow-md hover:shadow-lg hover:scale-105 transition-all duration-200 text-lg"
                 >
-                  {book.editionFormat === 'kindle' ? `${t.buy} (Kindle)` : t.buy}
+                  {book.editionFormatLabel ? `${t.buy} (${book.editionFormatLabel})` : t.buy}
                 </a>
                 <p className="mt-2 text-xs text-gray-500" data-affiliate-disclosure>{t.affiliateNote}</p>
                 </div>
