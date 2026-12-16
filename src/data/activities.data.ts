@@ -42,6 +42,10 @@ export const activities: Activity[] = [
     slug: 'story-builder',
     emoji: '📝',
     ages: '6-9',
+    // Book mode (2026-11-18): the book's character, setting and problem (storyDice) come
+    // preselected and its story words become a word bank; offered on every book page from the
+    // Story words strip, so it accepts any book as ?book=<id>.
+    anyBook: true,
     title: {
       en: 'Story Dice Creator',
       es: 'Creador de dados de historia',
@@ -184,16 +188,19 @@ export const activities: Activity[] = [
   {
     slug: 'puzzles',
     emoji: '🧩',
-    ages: '7-9',
+    ages: '6-9',
+    // Rebuilt (re-audit 2026-11-18) on each book's story words and sentences; offered on every
+    // book page from the Story words strip, so it accepts any book as ?book=<id>.
+    anyBook: true,
     title: {
       en: 'Puzzle Paradise',
       es: 'Paraíso de rompecabezas',
       fr: 'Paradis des énigmes',
     },
     desc: {
-      en: 'Word puzzles and riddles based on the stories, a thinking workout that builds vocabulary.',
-      es: 'Acertijos y rompecabezas de palabras inspirados en las historias — un entrenamiento mental que amplía el vocabulario.',
-      fr: 'Énigmes et jeux de mots inspirés des histoires — un entraînement mental qui enrichit le vocabulaire.',
+      en: 'Unscramble the story words and put the story sentences back in order, for any book in the collection. Prints as a worksheet.',
+      es: 'Ordena las letras de las palabras del cuento y vuelve a armar sus frases, para cualquier libro de la colección. Se imprime como ficha.',
+      fr: 'Remets les lettres des mots de l’histoire dans l’ordre et reconstitue ses phrases, pour n’importe quel livre de la collection. S’imprime comme une fiche.',
     },
     category: {
       en: 'Games',
@@ -652,5 +659,35 @@ export const activities: Activity[] = [
     title: { en: 'Rough to Smooth', es: 'De áspero a suave', fr: 'De rugueux à lisse' },
     desc: { en: 'Sand a rough plank smooth one patient stroke at a time, then choose a skill to grow slowly and print a seven-day practice card.', es: 'Lija una tabla áspera hasta dejarla suave, un movimiento paciente cada vez; luego elige una habilidad que harás crecer despacio e imprime una tarjeta de práctica de siete días.', fr: 'Ponce une planche rugueuse jusqu’à ce qu’elle soit lisse, un geste patient à la fois, puis choisis un savoir-faire à faire grandir doucement et imprime une carte d’entraînement de sept jours.' },
     category: { en: 'Patience', es: 'Paciencia', fr: 'Patience' },
+  },
+  // ── Activity Studio, wave 5 (re-audit §7d): a second activity for the two B+ books.
+  {
+    slug: 'everyone-gets-heard',
+    bookSpecific: true,
+    emoji: '🙋',
+    ages: '5-9',
+    title: { en: 'Everyone Gets Heard', es: 'Que todos sean escuchados', fr: 'Tout le monde est écouté' },
+    desc: { en: 'Spot the raised hand nobody in the room sees, then make a family or class promise about how the quietest hand gets heard, with a talking token to print.', es: 'Encuentra la mano levantada que nadie ve en la sala y haz una promesa en familia o en clase sobre cómo se escuchará a la mano más callada, con una ficha para hablar que se imprime.', fr: 'Trouve la main levée que personne ne voit dans la pièce, puis fais une promesse en famille ou en classe sur la façon d’écouter la main la plus discrète, avec un jeton de parole à imprimer.' },
+    category: { en: 'Listening', es: 'Escuchar', fr: 'Écoute' },
+  },
+  {
+    slug: 'coins-you-cant-spend',
+    bookSpecific: true,
+    emoji: '🪙',
+    ages: '5-9',
+    title: { en: 'Coins You Can’t Spend', es: 'Monedas que no se gastan', fr: 'Des pièces qu’on ne dépense pas' },
+    desc: { en: 'Mint a coin for each thing no money could buy, fill a treasury richer than the emperor’s, and print a week of coins to notice one each day.', es: 'Acuña una moneda por cada cosa que el dinero no puede comprar, llena un tesoro más rico que el del emperador e imprime una semana de monedas para notar una cada día.', fr: 'Frappe une pièce pour chaque chose que l’argent ne peut pas acheter, remplis un trésor plus riche que celui de l’empereur et imprime une semaine de pièces pour en remarquer une chaque jour.' },
+    category: { en: 'Gratitude', es: 'Gratitud', fr: 'Gratitude' },
+  },
+  // ── Collection Story Dice (activities audit 2026-11, §5c item 3): three dice whose faces all
+  // come from the twenty books (src/data/storyDice.data.ts). Not tied to one book, so neither
+  // bookSpecific nor anyBook.
+  {
+    slug: 'collection-story-dice',
+    emoji: '🎲',
+    ages: '5-9',
+    title: { en: 'Collection Story Dice', es: 'Dados de cuentos de la colección', fr: 'Dés à histoires de la collection' },
+    desc: { en: 'Roll a character, a setting and a problem from the twenty books of the collection, then tell, write or draw a story that mixes them and print your story-starter card.', es: 'Lanza un personaje, un lugar y un problema sacados de los veinte libros de la colección; luego cuenta, escribe o dibuja un cuento que los mezcle e imprime tu tarjeta para empezar.', fr: 'Lance un personnage, un lieu et un problème tirés des vingt livres de la collection, puis raconte, écris ou dessine une histoire qui les mélange et imprime ta carte de départ.' },
+    category: { en: 'Creativity', es: 'Creatividad', fr: 'Créativité' },
   },
 ];

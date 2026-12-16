@@ -14,7 +14,7 @@
 
 import { useLanguage, type Language } from '../lib/language';
 import { amazonDp, AMAZON_AUTHOR_URL } from '../lib/amazon';
-import { books, ALL_LANGUAGES, type Book } from './books.data';
+import { books, ALL_LANGUAGES, type Book, type Edition } from './books.data';
 import type { ThemeId } from './taxonomy';
 
 export { books, ALL_LANGUAGES };
@@ -29,6 +29,7 @@ export interface LocalizedBook {
   themeIds: ThemeId[];
   languages: string[];
   amazonUrl: string;
+  editionFormat?: Edition['format'];
   /** Language of the Amazon edition the Buy link points at ('en' when the site language has no own edition). S5-003. */
   editionLang: Language;
   featured?: boolean;
@@ -52,14 +53,15 @@ export const isComingSoon = (b: { status?: string }): boolean => b.status === 'c
 function localize(book: Book, lang: Language): LocalizedBook {
   const en = book.editions.en;
   const ed = book.editions[lang] ?? en;
-  const asin = ed.asin ?? en.asin;
+  const { asin, marketplace, format } = ed.asin ? ed : en;
   return {
     id: book.id,
     coverImage: ed.cover ?? en.cover ?? '',
     ageRange: book.ageRange,
     themeIds: book.themeIds,
     languages: ALL_LANGUAGES,
-    amazonUrl: asin ? dp(asin) : AMAZON_AUTHOR_URL,
+    amazonUrl: asin ? dp(asin, marketplace) : AMAZON_AUTHOR_URL,
+    editionFormat: format,
     editionLang: book.editions[lang]?.asin ? lang : 'en',
     featured: book.featured,
     status: book.status,

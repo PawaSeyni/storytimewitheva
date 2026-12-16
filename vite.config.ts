@@ -9,6 +9,22 @@ export default defineConfig({
       '@': path.resolve(import.meta.dirname, './src'),
     },
   },
+  build: {
+    rolldownOptions: {
+      output: {
+        // Vite 8.4 (Rolldown 1.5) folds shared modules into the entry chunk. Keep the content
+        // data in their own chunks, as before the upgrade: they change with every catalog or
+        // activity edit, so a separate file lets returning visitors keep the cached entry
+        // (and keeps the entry under its 140 KB budget). 2026-12-16.
+        codeSplitting: {
+          groups: [
+            { name: 'books.data', test: /src[\\/]data[\\/]books\.data\.ts/ },
+            { name: 'taxonomy', test: /src[\\/]data[\\/](activities\.data|taxonomy|resources)\.ts/ },
+          ],
+        },
+      },
+    },
+  },
   server: {
     host: '0.0.0.0',
     // Dev server only. Dropped the wildcard 'all' (it defeats Vite's host check).

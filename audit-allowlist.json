@@ -1,4 +1,5 @@
 {
   "_doc": "S8-014: advisories that do not block CI. Each needs the reason it does not apply, an owner and a review date within 90 days. Reviewed at every release audit.",
-  "allow": []
+  "allow": [],
+  "_history": "2026-12-16: the 8 picomatch/vite entries (GHSA-fc5q-39xc-vjpf, review due 2026-12-18) were removed; after npm audit fix the dependency tree has no advisories at all (SW-027)."
 }

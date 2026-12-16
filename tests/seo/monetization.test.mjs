@@ -15,13 +15,13 @@ const TAG = 'tag=storytimewi20-20';
 const LOCALES = { en: '', fr: '/fr', es: '/es' };
 const read = (route) => readFileSync(path.join(DIST, route.replace(/^\//, ''), 'index.html'), 'utf8');
 
-test('retailer links — every Amazon link on every book page carries the affiliate tag, opens in a new tab with noopener', () => {
+test('retailer links — use marketplace-specific tagging and open in a new tab with noopener', () => {
   for (const [, prefix] of Object.entries(LOCALES)) for (const b of books) {
     const h = read(`${prefix}/books/${b.id}`);
-    const links = h.match(/<a\b[^>]*href="https:\/\/www\.amazon\.com[^"]*"[^>]*>/g) ?? [];
+    const links = h.match(/<a\b[^>]*href="https:\/\/www\.amazon\.(?:com|es|fr)\/[^"]*"[^>]*>/g) ?? [];
     assert.ok(links.length >= 1, `${prefix}/books/${b.id}: no Amazon link`);
     for (const a of links) {
-      assert.ok(a.includes(TAG), `${prefix}/books/${b.id}: Amazon link without the affiliate tag`);
+      assert.equal(a.includes(TAG), a.includes('https://www.amazon.com/'), `${prefix}/books/${b.id}: incorrect Amazon affiliate tag`);
       assert.ok(/target="_blank"/.test(a) && /rel="[^"]*noopener/.test(a), `${prefix}/books/${b.id}: Amazon link must open in a new tab with noopener`);
     }
   }
@@ -48,9 +48,13 @@ test('disclosure — the footer carries the affiliate note with TEXT in every la
 test('edition mapping — the Buy link points at the language edition when one exists, else the English one', () => {
   for (const [loc, prefix] of Object.entries(LOCALES)) for (const b of books) {
     const h = read(`${prefix}/books/${b.id}`);
-    const expected = b.editions[loc]?.asin ?? b.editions.en.asin;
-    if (!expected) continue;
-    assert.ok(h.includes(`amazon.com/dp/${expected}?`), `${prefix}/books/${b.id}: Buy link should use ASIN ${expected}`);
+    const edition = b.editions[loc]?.asin ? b.editions[loc] : b.editions.en;
+    if (!edition.asin) continue;
+    const marketplace = edition.marketplace ?? 'com';
+    const suffix = marketplace === 'com' ? `?${TAG}` : '';
+    const url = `https://www.amazon.${marketplace}/dp/${edition.asin}${suffix}`;
+    const buyGroup = h.split('data-cta="buy"')[1]?.split('</div>')[0];
+    assert.ok(buyGroup?.includes(`href="${url}"`), `${prefix}/books/${b.id}: Buy link should point to ${url}`);
   }
 });
 
@@ -61,6 +65,17 @@ test('CTA states — a coming-soon book shows no Buy link; a published book show
     if (b.status === 'coming-soon') assert.equal(buyGroups, 0, `${b.id}: coming soon must not sell`);
     else assert.equal(buyGroups, 1, `${b.id}: one Buy group`);
   }
+});
+
+test('the Spanish Tower detail and catalog links identify the Amazon.es Kindle edition', () => {
+  const detail = read('/es/books/tower-touched-sky');
+  const catalog = read('/es/books');
+  const buyGroup = detail.split('data-cta="buy"')[1]?.split('</div>')[0];
+  const kindleLink = /<a\b[^>]*href="https:\/\/www\.amazon\.es\/dp\/B0HHW37V6W"[^>]*>[^<]*\(Kindle\)<\/a>/;
+  assert.match(buyGroup ?? '', kindleLink);
+  assert.match(catalog, kindleLink);
+  assert.doesNotMatch(buyGroup ?? '', /Tapa blanda/);
+  assert.match(detail, /"bookFormat":"https:\/\/schema\.org\/EBook"/);
 });
 
 test('related books — links are localized, resolve to prerendered pages, never self, never duplicated (S5-016)', () => {

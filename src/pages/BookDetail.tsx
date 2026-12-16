@@ -72,7 +72,8 @@ export default function BookDetail() {
   // S5-002: one "Purchase CTA View" per book page, when the Buy group is actually viewable.
   useEffect(() => {
     const el = buyRef.current;
-    if (!el || !book) return;
+    // Impression only: a browser without IntersectionObserver skips it rather than throwing.
+    if (!el || !book || typeof IntersectionObserver === 'undefined') return;
     let fired = false;
     const io = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting && !fired) {
@@ -128,7 +129,7 @@ export default function BookDetail() {
       author: { '@type': 'Person', name: 'Eva Gallo' },
       publisher: { '@type': 'Organization', name: 'Pawa Press Inc.' },
       inLanguage: book.languages.map(f => FLAG_TO_LANG[f]).filter(Boolean),
-      bookFormat: 'https://schema.org/Paperback',
+      bookFormat: book.editionFormat === 'kindle' ? 'https://schema.org/EBook' : 'https://schema.org/Paperback',
       image: ogImage,
       url: `${SITE_URL}${localizePath(`/books/${book.id}`, language)}/`,
       ...(isbn ? { isbn } : {}),
@@ -295,7 +296,7 @@ export default function BookDetail() {
                 )}
                 <div role="group" aria-label={t.buyGroup} ref={buyRef} data-cta="buy">
                 <p className="text-sm text-gray-500 mb-3">
-                  📖 {t.paperback} · 📱 {t.ebook} · {t.priceNote}
+                  {book.editionFormat === 'kindle' ? '📱 Kindle' : `📖 ${t.paperback} · 📱 ${t.ebook}`} · {t.priceNote}
                 </p>
                 <a
                   href={book.amazonUrl}
@@ -304,7 +305,7 @@ export default function BookDetail() {
                   onClick={() => track('Purchase Click', { book: book.id, destination: 'amazon', placement: 'detail', edition: book.editionLang, ...ctaExperiment.conversionProps() })}
                   className="inline-block w-full sm:w-auto text-center py-3 px-8 bg-linear-to-r from-orange-400 to-orange-500 text-white font-bold rounded-full shadow-md hover:shadow-lg hover:scale-105 transition-all duration-200 text-lg"
                 >
-                  {t.buy}
+                  {book.editionFormat === 'kindle' ? `${t.buy} (Kindle)` : t.buy}
                 </a>
                 <p className="mt-2 text-xs text-gray-500" data-affiliate-disclosure>{t.affiliateNote}</p>
                 </div>
@@ -351,7 +352,8 @@ export default function BookDetail() {
       <RelatedActivities slugs={activitySlugs} bookId={book.id} />
       <StoryWords bookId={book.id} />
 
-      <ResourceStrip />
+      {/* Per-book guides and printables (books.data.ts relatedResourceIds); falls back to the shared set. */}
+      <ResourceStrip bookId={book.id} />
     </main>
   );
 }

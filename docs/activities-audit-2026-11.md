@@ -230,13 +230,13 @@ On every book page, the Story words strip offers 6 more activities in that book'
 | A Little Boat's Big Wish | 3-7 | ★Puddle Voyage, Rhyme, Coloring | 1 | **A-** | Rhymes are generic; no boat coloring page |
 | The Cloud Collector | 4-8 | ★Cloud Detective, Rhyme, Story Map | 1 | **A-** | — |
 | The Little Mapmaker | 4-8 | ★Map My World, Story Map, Coloring | 1 | **A-** | — |
-| The Tower That Touched the Sky | 5-9 | ★Ask-First Architect, Journal, Bingo | 1 | **B+** | Two of three are generic reading logs |
-| The Emperor's True Treasure | 5-9 | ★True Treasure Chest, Journal, Bingo | 1 | **B+** | Same set as Tower |
+| The Tower That Touched the Sky | 5-9 | ★Ask-First Architect, ★Everyone Gets Heard, Journal | 2 | **A** | Fixed in pass 14 |
+| The Emperor's True Treasure | 5-9 | ★True Treasure Chest, ★Coins You Can't Spend, Journal | 2 | **A** | Fixed in pass 14 |
 | The Sparrow Who Saved the Forest | 4-8 | ★Small Noticer, ★Kindness Ripple (shared), Journal, Bingo | 1 | **A-** | Fixed in pass 12. Before: its only book-specific activity was shared with *Butterfly Effect* |
 | The Butterfly Effect | 5-9 | ★Kindness Chain, ★Kindness Ripple (shared), Emotion Wheel, Journal | 1 | **A-** | Fixed in pass 12. Before: shared its only activity with *Sparrow* |
 | The Sanding Block | 5-9 | ★Rough to Smooth, ★Maker Passport (shared), Bookmark, Craft Corner | 1 | **A-** | Fixed in pass 12. Before: shared the passport with Heidi and Mira |
 
-**Grade spread:** 6 A, 9 A-, 2 B+, 3 B, and nothing below B at the re-audit. **After pass 12:** 6 A, 12 A-, 2 B+. At the first audit: 0 A, 3 A-, 2 B+, 6 B, 2 C, 4 C- and 3 D.
+**Grade spread:** 6 A, 9 A-, 2 B+, 3 B, and nothing below B at the re-audit. **After pass 12:** 6 A, 12 A-, 2 B+. **After pass 14:** 8 A, 12 A-, nothing below A-. At the first audit: 0 A, 3 A-, 2 B+, 6 B, 2 C, 4 C- and 3 D.
 
 ### 7c. New and remaining findings
 
@@ -246,37 +246,37 @@ On every book page, the Story words strip offers 6 more activities in that book'
    - Bingo, Emotion Wheel and Build-a-Scene (5 each);
    - Bookmark, Craft Corner and Rhyme (3 each).
 
-   Two of these improvements need no art:
-   - **Journal:** pre-fill the book title and cover when opened from a book.
-   - **Emotion Wheel:** ask "How did <character> feel?".
-3. **Puzzle Paradise still has fairy-tale content:** "Red Riding Hood" and "Wolf & Grandma". It's unlinked from every book, but it's on the Activities hub, where a wolf-and-grandma puzzle can be confused with *Leo and the Wolf*.
+   Two of these improvements need no art, and were **done in pass 13**:
+   - **Journal:** pre-fills the book title and cover when opened from a book.
+   - **Emotion Wheel:** asks "How did <character> feel in the story?".
+3. ~~**Puzzle Paradise still has fairy-tale content.**~~ **Rebuilt in pass 13** on each book's story words and sentences (owner decision: rebuild, not retire).
 4. **Five activities are linked from no book and have no book mode:** Story Builder, Puzzle Paradise, Counting & Numbers, World Geography and Reading Tracker. The Reading Passport is also unlinked, but book pages reach it from the "Read" button, so it's fine.
 5. **Rhyme & Sing-Along** is still public-domain nursery rhymes ("Twinkle Twinkle") on three books about clouds, rain and a boat.
-6. **Bookmark Designer** still offers generic quotes ("Keep Reading"), not lines from the books.
+6. ~~**Bookmark Designer** still offers generic quotes.~~ **Done in pass 14:** opened from a book, the bookmark starts with that book's own line.
 7. **The Studio printables are still text and emoji only.** A spot illustration from each book was the first audit's top idea for making prints shareable. It needs artwork.
-8. **`relatedResourceIds` is still empty for every book,** so the Resources page and the book pages don't point to each other.
-9. **Nothing points to the 20 activity kits yet.** They're noindex and deliberately not linked from the site, so until pins, posts or ads link to them, they get no visitors.
+8. ~~**`relatedResourceIds` is still empty for every book.**~~ **Done in pass 15.** This reversed the September decision (backlog B-03) to keep a shared strip; the guides now carry theme tags, which was the missing signal.
+9. **Nothing points to the 20 activity kits yet.** They're noindex and deliberately not linked from the site, so until pins, posts or ads link to them, they get no visitors. **Pass 15 drafted the 60 pins** for the owner's approval.
 10. **No measurement since September.** The funnel events and the `book` property are in place, and so are the MailerLite tags for the kits. But nobody has looked at book → activity → completion, or at signups by kit.
 
 ### 7d. Updated to-do list
 
 | Priority | Item | Needs | Effort | Why now |
 |---|---|---|---|---|
-| **P0** | **First funnel report:** book page → activity click-through by book, completions by activity and source book, signups by magnet (including the 20 kits) | Analytics access (Plausible) and MailerLite | S | 11 passes shipped with no data on what children actually use. This decides what gets built next. |
-| **P0** | **Point traffic at the 20 kits:** one Pinterest pin and caption per book linking to `/free/<book-id>-companion` | Owner approval of copy; pin art from existing covers | S–M | The kits get no visitors until something links to them |
+| **P0** | **First funnel report:** book page → activity click-through by book, completions by activity and source book, signups by magnet (including the 20 kits). **Done:** email half in `docs/analytics/REPORT_2026-11-18-signups.md`, traffic half in `docs/analytics/REPORT_2026-11-18-funnel.md`. About 640 visitors in six months, 58% from one August paid Pinterest campaign (5-second visits, about 1% signup); organic French and Spanish posts converted at 20-40%; 22 book-page visitors; activities barely visited because traffic is low, not because of the activities. | — | S | 11 passes shipped with no data on what children actually use. This decides what gets built next. |
+| **P0** | **Point traffic at the 20 kits.** **Drafted in pass 15:** 60 pins (EN/ES/FR per book, ids P-078 to P-137, tracked links) in `docs/marketing/KIT_PINS_2026-11.md`, awaiting the owner's tick per pin. | Owner approval of copy; pin art from existing covers | S–M | The kits get no visitors until something links to them |
 | ~~**P1**~~ | ~~**One activity of their own for *Sparrow*, *Butterfly Effect* and *Sanding Block*.**~~ **Done in pass 12.** Ideas from their descriptions: *Small Noticer* (spot what the big animals miss), *Kindness Chain* (each kind act leads to the next; a paper chain to print), *Rough to Smooth* (patient strokes that smooth a plank, with a practice card) | — | M (3 Studio pages) | They're the three B books; this gives 20/20 books an activity of their own |
-| **P1** | **Book mode for the two most-linked generic activities:** Adventure Journal pre-fills the book; Emotion Wheel asks how the book's character felt | — | S–M | 12 book links become book-aware |
-| **P1** | **Fix Puzzle Paradise:** replace the fairy-tale puzzles with each book's story words (word scrambles, `?book=`), or retire it | Owner decision: rebuild or retire | S | Off-brand content on the hub |
+| ~~**P1**~~ | ~~**Book mode for the two most-linked generic activities**~~ **Done in pass 13.** | — | S–M | 12 book links became book-aware |
+| ~~**P1**~~ | ~~**Fix Puzzle Paradise**~~ **Rebuilt in pass 13** on the books' words and sentences. | Owner chose: rebuild | S | Off-brand content on the hub |
 | **P1** | **Coloring pages from the book illustrations,** starting with the 7 books that link Coloring | Owner artwork | M (art) | Coloring is now the most-linked activity |
-| **P2** | **Themed classroom units** (kindness, patience, courage, feelings, curiosity) | Owner decision: open, gated, or open plus a gated pack | M | Teacher audience; the content already exists |
-| **P2** | **Bookmark quotes per book:** each book's own line, in three languages | — | S | Cheap, and makes 3 links book-aware |
-| **P2** | **A second activity for *Tower* and *Emperor*,** replacing one of their two generic logs | — | M | The two B+ books |
-| **P2** | **Link books to resources** (`relatedResourceIds`): the worksheet, kit and guides | — | S | The Resources page and book pages don't point to each other |
-| **P2** | **Trim the `/books` catalog HTML** (135–140 KB; warning at 130) | — | S | The last budget warning |
+| ~~**P2**~~ | ~~**Themed classroom units**~~ **Done in pass 15:** five open unit pages at `/classroom/<unit>` with a 5-day plan each, plus a gated pack per unit (owner chose: open plus a gated pack). | — | M | Teacher audience; the content already exists |
+| ~~**P2**~~ | ~~**Bookmark quotes per book**~~ **Done in pass 14.** | — | S | Cheap, and makes 3 links book-aware |
+| ~~**P2**~~ | ~~**A second activity for *Tower* and *Emperor***~~ **Done in pass 14:** Everyone Gets Heard and Coins You Can't Spend. | — | M | The two B+ books |
+| ~~**P2**~~ | ~~**Link books to resources**~~ **Done in pass 15.** | — | S | The Resources page and book pages don't point to each other |
+| ~~**P2**~~ | ~~**Trim the `/books` catalog HTML**~~ **Done in pass 15:** 113–117 KB. No budget warnings remain. | — | S | The last budget warning |
 | **P3** | **Story sequencing cards** | 4–6 scene images per book | M | Waiting on art |
 | **P3** | **Original songs** for the cloud, rain and boat books in Rhyme & Sing-Along | Lyrics (owner) | M | Replaces nursery rhymes on 3 books |
 | **P3** | **Spot illustrations on the Studio printables** | Owner artwork | M (art) | Makes prints shareable |
-| **P3** | **Collection Story Dice** (characters, settings and problems from the 20 books) | — | S | Fun extra, no assets needed |
+| ~~**P3**~~ | ~~**Collection Story Dice**~~ **Done in pass 15.** | — | S | Fun extra, no assets needed |
 | **P3** | **Decide on the unlinked generic activities** (Story Builder, Counting & Numbers, World Geography, Reading Tracker): give them a book mode or retire them | Owner decision | S | Hub clean-up |
 
 ---
@@ -493,3 +493,137 @@ New Studio pages, each listed first on its book page:
 **Links that made room.** The shared activities move to second place. *Sparrow* no longer links Character Workshop (Leo still does), and *Butterfly Effect* no longer links Bingo (five other books still do).
 
 **Tests:** the Studio unit test covers 27 pages and allows a shared activity to sit in a different slot per book; the Studio browser test covers the three new pages (30 pass). All three were played through in EN, ES and FR, and each prints on one page.
+
+### Pass 13: the generic activities learn which book they came from (re-audit §7c items 2 and 3)
+
+- **Adventure Journal** (linked from 7 books). Opened with `?book=<id>`, it fills the book in:
+  - normal mode shows the cover and pre-fills the title, and the saved entry keeps the book id, so the journal and the Profile page show the cover and the title in the reader's language. If the child types a different title, the id is dropped so they never disagree;
+  - little-reader mode starts with that cover already selected.
+- **Emotion Wheel** (linked from 5 books). Opened with `?book=<id>` from one of them, a banner names the book and the wheel asks how its character felt: "How did Diego feel in the story? Tap a feeling on the wheel, then tell a grown-up when." Each feeling then asks "Do you think Diego felt this way in the story? When?" before the game's own question.
+  - **New data: `src/data/bookHeroes.data.ts`**, who each book is about in the words of its own description: Diego; Cirro; the crooked little apple tree; the quiet girl; and, for *The Butterfly Effect*, "the people in the story". `scripts/patch-games.mjs` bakes it into the game for the books that link the wheel.
+  - The wording never needs an adjective to agree with the hero, so "la niña tranquila" and "le petit pommier tordu" read correctly.
+- **Puzzle Paradise rebuilt** (owner decision: rebuild). The fairy-tale scrambles, riddles, "Wolf & Grandma" matching and logic puzzles are gone. For any book in the collection, it now offers:
+  - **Unscramble the story words:** the book's eight story words in the page language, accent-free so a child can type them, with a hint in the other two languages, three tries, then "show the word";
+  - **Put the sentence back together:** the book's three story sentences as word tiles to tap in order;
+  - a score ("Solved: 7 of 11"), a "Puzzle Master" line, and a **one-page printable worksheet** of the same puzzles.
+  - Shuffles are seeded by book and language, so the page is the same on the server, in the browser and after a reload. Now an `anyBook` activity, ages 6-9, reached from a new "🧩 Word puzzles" button in every book's Story words strip.
+- **Tests:** `tests/funnel/book-modes.test.mjs`: the Journal reads the source book in both modes; every book that links the wheel has a hero and the baked data matches the catalog; the puzzles carry no fairy-tale content; for every book and language, each scramble is a true permutation that never equals the answer and is stable between runs.
+
+### Pass 14: the last two B+ books, bookmark lines, and the first signups report
+
+- **Everyone Gets Heard** (*The Tower That Touched the Sky*, 5-9), listed second on its book page. In three rooms (a meeting, a classroom, a dinner table) one small figure has a hand up while everyone else talks; find it before it's too late ("You saw it! Victor never did."). Then pick up to three ways the family or class will make sure the quietest hand is seen, and answer the book's own question: what would you have asked Victor? Prints a "Getting-Heard Promise" card with a talking token to cut out.
+- **Coins You Can't Spend** (*The Emperor's True Treasure*, 5-9), listed second on its book page. Mint up to seven coins for things no money could buy (a hug, a story at bedtime, a walk together, or two of the child's own), watch the emperor's empty treasury fill, and choose one coin to "spend" today. Prints a week of coins to colour one each day.
+- Both replace Bingo on those book pages. Bingo stays on three books. The *Ages 8-9* collection, which featured Bingo, now features Craft Corner instead, which its member books do link.
+- **Bookmark Designer book mode.** Opened from a book page, the bookmark starts with that book's own line, and "Surprise me" can pick it too. **New data: `src/data/bookQuotes.data.ts`**, one line per book in three languages, each drawn from the book's catalog description or theme and short enough for the bookmark's 30-character field ("Build with questions", "Kindness travels", "Even shadows have adventures").
+- **First signups report** (`docs/analytics/REPORT_2026-11-18-signups.md`), from the MailerLite account: 16 active site signups since August, falling from 7 a month to 2 once posting stopped; French flashcards and the Spanish bundle were the two posts that produced repeat signups; the 20 activity kits have had no signups because nothing links to them; the account is shared with another project and test addresses, which inflate the raw count 3×. The Plausible half of the funnel report is still to do.
+- **Grades:** 8 A, 12 A-, nothing below A-.
+- **Tests:** `tests/funnel/book-quotes.test.mjs` (one line per book, three languages, within 30 characters, wired to the bookmark); the Studio tests cover 29 pages.
+
+### Pass 15: five items built in parallel
+
+Five pieces of work were run side by side, each in its own copy of the repo, then merged.
+
+- **Kit pins drafted for approval** (`docs/marketing/KIT_PINS_2026-11.md`). 60 pins: an EN, ES and FR pin for each of the 20 books, ids P-078 to P-137, each with a tracked link (`utm_campaign=kit_<book-id>`, `utm_content=<pin id>`) to `/free/<book-id>-companion`, the board, the cover to use and a tick box. The copy promises exactly what the kit delivers. Flagged: *A Little Boat's Big Wish* has no local cover file, and the ids must be confirmed against the Pinterest tracker before scheduling.
+- **Books and resources point to each other.** Every book now carries two or three `relatedResourceIds`: the parents' guide for every book; the bedtime routine chart (ages 3-7 books) or the classroom follow-up sheets (5-9 books); and the parent guide that shares the most themes with the book, where one does. The book page shows them in a "Guides and printables for this book" block, and the Resources page shows "Pairs with: <books>" under each guide and printable. This reverses the September B-03 decision (a shared strip), which was made before the guides had theme tags; the decision change is recorded in `docs/backlog.md` and `docs/PUNCH_LIST.md`.
+- **The `/books` catalog HTML is under budget:** 136/140/142 KB → 113/116/117 KB. The three status icons on every book card (60 inline SVGs, 25 KB) became one shared sprite, and the catalog's structured data dropped a description field that each book page already carries. Nothing visible changed. **No performance-budget warnings remain.**
+- **Collection Story Dice** (`/activities/collection-story-dice`, ages 5-9). Three dice, a character, a setting and a problem, whose faces all come from the 20 books' own descriptions ("Leo the shepherd", "a meadow under the sky", "a cloud that can't be kept"), each face naming and linking its book. Roll, lock a die, re-roll; tell, write or draw the story; a read-aloud of the three faces; a printable story-starter card. New data `src/data/storyDice.data.ts`.
+- **Themed classroom units** (owner decision: open pages plus a gated pack). Five units at `/classroom/<unit>` with an index at `/classroom`, in three languages, indexable: Kindness (Sparrow, Butterfly Effect, Meadowbrook), Patience (Sanding Block, Heidi, Mira), Courage (Diego, Leo), Feelings (Pawa, Crooked Apple Tree), Curiosity (Cloud Collector, Little Mapmaker, Colors). Each has a 5-day plan built only from things that exist (the books, their Studio activities, the worksheet, Pixel's quiz, the word games, the discussion prompts), the unit's story words, and a gated **classroom pack** at `/free/<unit>-pack` that delivers the unit's worksheets, quizzes and activities as links plus the parents' guide and follow-up sheets as downloads. Linked from the teachers' section of `/resources` and from the educator collections. Data in `src/data/classroomUnits.ts` (light, used by the signup form) and `src/data/classroomUnitPlans.ts` (the plans, loaded only by the unit page, to keep the entry bundle small).
+- **Size:** the entry bundle is 116 KB gz (budget warn 125, fail 140), up from 110, from the five unit packs' offer copy in the signup form.
+- **Tests:** `tests/funnel/book-resources.test.mjs`, `tests/funnel/story-dice.test.mjs`, `tests/funnel/classroom-units.test.mjs`, `tests/seo/classroom-units.test.mjs`, and new book-page checks in `tests/seo/a11y.test.mjs`. 284 unit tests, 435 prerendered routes, 395 SEO tests.
+- **For the owner to read:** the unit titles, descriptions and 25 teacher notes are new copy in three languages; the pins need a tick per pin.
+
+### Pass 16: the traffic half of the funnel report
+
+`docs/analytics/REPORT_2026-11-18-funnel.md`, from a Plausible export of the whole site history (21 May to 18 November 2026). With the signups report, this closes the P0 "first funnel report".
+- **About 640 visitors in six months.** 374 (58%) came from one paid Pinterest campaign in August; they stayed about 5 seconds and signed up at about 1%. Since September the site draws 15 to 35 visitors a week.
+- **Organic French and Spanish posts converted at 20-40%** (P-032, FB-025, P-012), against about 1% for the paid pins. A third of all visitors are in Spanish-speaking countries.
+- **The signup leak is form view → form start (4%);** once someone starts typing, 94% finish.
+- **Only 22 people have opened a book page, and the activities have had almost no visitors.** That is a traffic problem, not an activity problem. The exception is **Story Builder** (25 visitors, mostly from Google, about 2 minutes on the page), so it should be kept and given a book mode.
+- **Google's one door is the follow-up activities guide** (64 entries, 85-88% leave from it).
+- **10 client TypeErrors,** 9 on the homepage. The event records no message, so the cause needs engineering follow-up.
+
+**Updated next steps:** post the kit pins organically, leading with Spanish and French (do not boost yet); find the homepage TypeError; give the follow-up activities guide a next step (classroom units, kits); give Story Builder a book mode.
+
+### Pass 17: acting on the funnel report
+
+Three fixes from `docs/analytics/REPORT_2026-11-18-funnel.md`, built in parallel and merged.
+- **The client errors, partly found.**
+  - The one on an activity page was real. When a page's code file fails to load (after a deploy removes the old files, or on a flaky in-app connection), the page went blank with "Failed to fetch dynamically imported module". It now **reloads once to recover**, guarded to at most once every 5 minutes and never when session storage is blocked (`src/lib/chunkRecovery.ts`).
+  - Two crash paths for embedded browsers were closed: speech on a WebView whose `speechSynthesis` is not an event target, and a missing IntersectionObserver.
+  - The nine homepage errors could not be reproduced from the site's code; the likeliest source is scripts the Pinterest in-app browser injects. **`Client Error` now records a redacted `message`, the script file name and line:col**, so the next ones can be traced.
+- **A next step on every parent guide.** Google sends almost all its search visitors to the follow-up activities guide, and most left from it. All eight guides now show "Try it with a book" twice: a compact block about 40% of the way down, and a fuller one at the end with 3-4 book covers, the free printable and the five classroom units. Clicks are tracked as `Continue Journey {placement: guide}`.
+- **Story Builder book mode.** The activity people find through search now opens in a book's mode from every book page (new "✍️ Story builder" link): the book's character, setting and problem preselected, its story words as a word bank, and a back link. It is now an `anyBook` activity. Two generic characters that could be mistaken for catalog books were renamed: a clever fox (too close to Russet) is now an otter, and a fairy named Luna (*The Cloud Collector*'s Luna) is now Clover.
+- **Tracker rows** for the owner's master tracker: `docs/marketing/tracker-punch-list-2026-11-18.csv` (17 to-dos) and `docs/marketing/tracker-pinterest-pins-2026-11-18.csv` (the 60 kit pins).
+- **Size:** total JavaScript is 462 KB, just over the 460 KB warning (fail 480), from this month's new pages. Entry bundle 117 KB (warn 125). A trimming pass, or a decision on the total budget, is due before the next new activity.
+
+### Pass 18: suggestions for the extras that need the owner's art or words
+
+`docs/content/ARTWORK_AND_SONGS_BRIEF_2026-11.md`. The owner reviewed the classroom unit copy (done).
+- **Four original songs,** ready to approve, each in English, Spanish and French and set to a public-domain tune: *Little Gray Cloud* (Pawa, "Twinkle, Twinkle"), *Little Yellow Boat* ("Row, Row, Row Your Boat"), *Clouds Up High* (Cloud Collector, "Frère Jacques") and a bonus, *Every Color Sings* (Rainbow Symphony, "The More We Get Together"). Every line comes from the book's catalog description. They need no artwork, and replace generic nursery rhymes on three books.
+- **Colouring pages:** a spec (SVG line art with closed fillable shapes, print PDFs, area counts by age) and one or two scenes for each of the 7 books that link Coloring.
+- **Story sequencing cards:** 4-6 scenes in order for all 20 books. Five books need the owner to pick the turning-point scenes, because their descriptions stop before it.
+- **Spot illustrations:** one 600 px transparent PNG per book, ideally a cover crop, reused across that book's printables (20 crops cover all 29).
+- **Suggested order:** songs first (approval only), then spot illustrations (first-pass crops from the existing covers are possible), then colouring pages, then sequencing cards.
+
+
+### Pass 19: the songs and the first spot illustrations
+
+The owner approved everything in pass 18's brief that needs no new art.
+- **Four original songs are live** in Rhyme & Sing-Along: *Little Gray Cloud* (Pawa), *Little Yellow Boat* (Little Boat), *Clouds Up High* (Cloud Collector) and *Every Color Sings* (Rainbow Symphony), in English, Spanish and French.
+  - Each book page opens the game on its own song (`?book=<id>`). *The Rainbow Symphony* now links the sing-along instead of Build-a-Scene.
+  - **Fixed along the way:** the sing-along's lyrics ignored `?lang=`, so Spanish and French book pages opened English lyrics. The URL language now wins, as in `i18n.js`.
+  - A test checks that every book linking the sing-along has a song, with equal line counts in all three languages.
+- **Spot illustrations, first pass:** 19 cover crops (`public/spots/`, 300 px WebP, about 363 KB in total, loaded lazily) appear at the top right of every Studio printable for their book, on screen and in print. Print page counts are unchanged.
+  - *A Little Boat's Big Wish* has no cover file yet, so it has no spot.
+  - Final art can replace any crop under the same file name.
+- **Still with the owner:** a native ES and FR sing-through (SW-018), a review of the crops (SW-019), and the colouring and sequencing art.
+
+### Pass 20: a size budget per page
+
+Total JavaScript reached 463 KB (warn 460). A second trimming pass found nothing duplicated and no dead pages. The total is the sum of every page in the site, so it grows with each activity, while a visitor downloads only one page's share.
+- **New budget (owner decision):** the JavaScript each page downloads up front (its scripts and modulepreloads plus their static imports), warn 210 KB, fail 240 KB, checked for all 435 routes in CI. Heaviest today: Story Builder at 192 KB; median 181 KB; homepage 173 KB.
+- The site total stays as a loose ceiling (560 / 600). The entry (125 / 140) and per-chunk (35 / 50) budgets are unchanged.
+
+### Pass 21: getting the kits and the winning offers in front of people
+
+- **MailerLite:** site signups already land in the `storytimewitheva-signups` group. A new segment, "Eva — Real site signups", leaves out test addresses and counts 16 people, the same as the signups report.
+- **Repeat what worked:** `docs/marketing/REPEAT_WINNERS_2026-11.md` has 9 drafts for approval: 5 pins (P-138 to P-142: French and Spanish flashcards, Spanish and French bundle) and 4 Facebook posts (FB-047 to FB-050, Spanish bundle in FB-025's shape, French and Spanish flashcards). Ids are provisional until checked against the master tracker.
+- **Kit pin posting plan:** `docs/marketing/KIT_PINS_POSTING_PLAN_2026-11.md` orders the 60 kit pins and the 5 new pins at 5 a week from 23 November (13 weeks): Spanish and French first, books with existing visitors first, Little Boat last. Every pin has a checklist: image, link check, posted, logged. Every link was checked against the build.
+
+### Pass 22: pin ids moved onto the tracker's range
+
+P-078 to P-110 already belonged to published or planned pins in the owner's master tracker, so the first-draft ids would have mixed new clicks into old pins' attribution. The owner renumbered the 65 new pins to **P-111 to P-175, in posting-date order** (map: `PIN_ID_MAP_2026-11-18.csv` in the tracker folder). The 62 images were renamed in two passes (the old and new ranges overlap), and the pins tracker CSV, the posting schedule (links and images), the posting plan, both pin docs and `scripts/make-kit-pins.mjs` (the classroom-angle pin is now P-121) use the new ids. Facebook posts FB-047 to FB-050 keep theirs. Little Boat's pins are P-154 (ES), P-155 (FR) and P-175 (EN), still waiting for a cover.
+
+### Pass 23: five merges that never deployed
+
+Production stayed on #273 (`453bf90`) while #274 to #278 merged. Those squash merges used GitHub's default message, which lists every commit on the long-lived work branch, and two old commits in that list say `[skip netlify]`. Netlify skips any build whose message contains that marker, and the post-deploy workflow skips its "wait for production" check on the same marker, so the gap was not flagged. **Fix:** this merge carries a short message of its own, so Netlify builds main (which already holds #274 to #278). **From now on** every squash merge passes an explicit commit message.
+
+### Pass 24: three fixes from the site audit
+
+From `docs/SITE_AUDIT_2026-11-18.md` §6.
+- **SW-023, lighter covers.** Two changes, measured on `/books/` against the live site:
+  - The 57 covers (700 px) were re-encoded at WebP quality 75: 5.8 to 4.4 MB, visually the same. `scripts/refresh-covers.mjs` now uses the same setting so a refresh doesn't undo it.
+  - Every cover has a 400 px copy (`public/covers/400/`, `scripts/make-cover-variants.py`). `sizedCover()` serves it for displays up to 400 px (the guides' book strips, classroom units, Continue Reading, search, journeys), and `BookCard` gives local covers a `srcset` (400w and 700w).
+  - Result on `/books/`: **phone about 2.0 to 1.35 MB** of covers (phones have 2 to 3 device pixels per CSS pixel, so cards rightly keep the 700 px file; the saving there is the re-encode), **desktop 1.27 MB to 0.16 MB**. Page image total 7.7 MB, under the 8 MB warning.
+- **SW-024, deploy check.** `post-deploy.yml` lets only the commit **title** opt out of the production check. A `[skip netlify]` copied into a squash merge's body now triggers a warning and the normal wait, so a build Netlify skipped is caught and recovered through the build hook.
+- **SW-025, em dashes.** The English privacy page no longer has one, and `tests/seo/copy-style.test.mjs` fails the build if an em dash appears in the visible copy, title or description of any indexable English page.
+- **SW-021** (signup attribution) is live and verified on production.
+
+### Pass 25: meta descriptions that fit (SW-026)
+
+125 indexable pages (32 EN, 44 ES, 49 FR) had descriptions over 160 characters. `Seo` now fits every description through `src/lib/metaDescription.ts` (whole sentences up to 155 characters; a word-boundary cut with an ellipsis when the first sentence alone is too long, 34 pages), so the visible copy that most descriptions are built from stays whole. Ten descriptions written for search (home, privacy, classroom in three languages, and *The Tower That Touched the Sky*) were rewritten by hand to keep their point. A built-page test now fails any indexable page over 160 characters. Before and after for every page: `docs/seo/META_DESCRIPTIONS_2026-11-19.md` (ES/FR for owner review).
+
+### Pass 26: English covers match KDP again
+
+All 20 English covers had been redesigned on KDP (brighter art and new title lettering; *The Fig Tree's Secret* and *Russet the Fox* keep their scenes with reworked titles), and the site still showed the previous art. The current main image of each paperback was read from its Amazon page by ASIN (1000 × 1000) and saved as `public/covers/<book>-en.webp` (700 px, WebP q75, 25 to 75 KB each, lighter than before), with fresh 400 px copies.
+- *A Little Boat's Big Wish* now has a local cover instead of a stale Amazon image id; it gets a printable spot, and its three pins (P-154 ES, P-155 FR, P-175 EN, which all use the English cover) now have images (SW-003 closed).
+- The 19 English kit pins (P-156 to P-174) were re-rendered with the new covers. Spanish and French covers and pins are unchanged.
+- The printable spots were recropped from the new covers by `scripts/make-spots.py`, which keeps one crop box per book so the next cover change is a re-run.
+
+### Pass 27: dependency review (SW-027)
+
+CI's audit gate started failing on 15 December for every PR: two new advisories, `cross-spawn` (critical, via ESLint) and `ws` (high, via Puppeteer, used only to prerender), neither shipped to the site. `npm audit fix` (no `--force`) moved them to patched versions within their ranges (cross-spawn 7.1.2, ws 8.23.3) along with the ESLint toolchain; `npm audit` now reports **0 vulnerabilities**. The 8 picomatch/vite allowlist entries, due for review on 18 December, no longer match anything and were removed, so `audit-allowlist.json` is empty. Lint, typecheck, 322 tests, build, 399 SEO tests, budgets and the secrets scan all pass on the new lockfile.
+
+### Pass 28: Vite 8.4.4 (security)
+
+A new critical advisory (GHSA-p4f5-76q4-ffq7, published 16 December) affects Vite 8.3.0 to 8.3.6: a network-exposed **development server** permits remote code execution. The production site is a static build and never runs that server, but `vite.config.ts` sets the dev server to `host: '0.0.0.0'`, which is the exposed case, and the audit gate blocked every PR. Vite was moved from 8.3.6 to **8.4.4** (minor). Vite 8.4's bundler folded the shared data chunks into the entry (118 to 172 KB, over its 140 KB budget, while what a page downloads stayed the same); `build.rolldownOptions.output.codeSplitting` groups now keep `books.data` and the taxonomy data in their own chunks, as before, so content edits don't invalidate the cached entry. Entry 117 KB, heaviest page 192 KB, `npm audit` 0 vulnerabilities, all tests pass.
