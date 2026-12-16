@@ -18,7 +18,7 @@ const read = (route) => readFileSync(path.join(DIST, route.replace(/^\//, ''), '
 test('retailer links — use marketplace-specific tagging and open in a new tab with noopener', () => {
   for (const [, prefix] of Object.entries(LOCALES)) for (const b of books) {
     const h = read(`${prefix}/books/${b.id}`);
-    const links = h.match(/<a\b[^>]*href="https:\/\/www\.amazon\.(?:com|es)\/[^"]*"[^>]*>/g) ?? [];
+    const links = h.match(/<a\b[^>]*href="https:\/\/www\.amazon\.(?:com|es|fr)\/[^"]*"[^>]*>/g) ?? [];
     assert.ok(links.length >= 1, `${prefix}/books/${b.id}: no Amazon link`);
     for (const a of links) {
       assert.equal(a.includes(TAG), a.includes('https://www.amazon.com/'), `${prefix}/books/${b.id}: incorrect Amazon affiliate tag`);
