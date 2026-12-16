@@ -78,6 +78,17 @@ test('the Spanish Tower detail and catalog links identify the Amazon.es Kindle e
   assert.match(detail, /"bookFormat":"https:\/\/schema\.org\/EBook"/);
 });
 
+test('the French Tower detail and catalog links identify the Amazon.fr paperback as Broché', () => {
+  const detail = read('/fr/books/tower-touched-sky');
+  const catalog = read('/fr/books');
+  const buyGroup = detail.split('data-cta="buy"')[1]?.split('</div>')[0];
+  const paperbackLink = /<a\b[^>]*href="https:\/\/www\.amazon\.fr\/dp\/B0HG3G7MNQ"[^>]*>[^<]*\(Broché\)<\/a>/;
+  assert.match(buyGroup ?? '', paperbackLink);
+  assert.match(catalog, paperbackLink);
+  assert.doesNotMatch(buyGroup ?? '', /Livre numérique/);
+  assert.match(detail, /"bookFormat":"https:\/\/schema\.org\/Paperback"/);
+});
+
 test('related books — links are localized, resolve to prerendered pages, never self, never duplicated (S5-016)', () => {
   for (const [, prefix] of Object.entries(LOCALES)) for (const b of books) {
     const h = read(`${prefix}/books/${b.id}`);

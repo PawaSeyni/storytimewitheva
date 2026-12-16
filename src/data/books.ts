@@ -30,6 +30,7 @@ export interface LocalizedBook {
   languages: string[];
   amazonUrl: string;
   editionFormat?: Edition['format'];
+  editionFormatLabel?: string;
   /** Language of the Amazon edition the Buy link points at ('en' when the site language has no own edition). S5-003. */
   editionLang: Language;
   featured?: boolean;
@@ -46,6 +47,7 @@ export interface LocalizedBook {
 }
 
 const dp = amazonDp;
+const paperbackLabels: Record<Language, string> = { en: 'Paperback', es: 'Tapa blanda', fr: 'Broché' };
 
 /** A book not yet for sale — show a "coming soon" placeholder instead of a Buy CTA. */
 export const isComingSoon = (b: { status?: string }): boolean => b.status === 'coming-soon';
@@ -62,6 +64,7 @@ function localize(book: Book, lang: Language): LocalizedBook {
     languages: ALL_LANGUAGES,
     amazonUrl: asin ? dp(asin, marketplace) : AMAZON_AUTHOR_URL,
     editionFormat: format,
+    editionFormatLabel: format === 'paperback' ? paperbackLabels[lang] : format === 'kindle' ? 'Kindle' : undefined,
     editionLang: book.editions[lang]?.asin ? lang : 'en',
     featured: book.featured,
     status: book.status,
