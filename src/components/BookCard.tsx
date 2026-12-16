@@ -127,7 +127,7 @@ export default function BookCard({ book, priority = false, onSelect }: BookCardP
               onClick={() => track('Purchase Click', { book: book.id, destination: 'amazon', placement: 'card', edition: book.editionLang })}
               className="btn-amazon text-xs px-3 py-2"
             >
-              {t.buy}
+              {book.editionFormat === 'kindle' ? `${t.buy} (Kindle)` : t.buy}
             </a>
           )}
         </div>
