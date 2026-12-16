@@ -15,7 +15,7 @@ export const withAffiliateTag = (url: string): string =>
   AMAZON_ASSOCIATE_TAG ? `${url}${url.includes('?') ? '&' : '?'}tag=${AMAZON_ASSOCIATE_TAG}` : url;
 
 /** Product link for an ASIN. The configured Associates tag is for Amazon.com. */
-export const amazonDp = (asin: string, marketplace: 'com' | 'es' = 'com'): string => {
+export const amazonDp = (asin: string, marketplace: 'com' | 'es' | 'fr' = 'com'): string => {
   const url = `https://www.amazon.${marketplace}/dp/${asin}`;
   return marketplace === 'com' ? withAffiliateTag(url) : url;
 };
