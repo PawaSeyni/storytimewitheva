@@ -160,8 +160,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027038', cover: '/covers/colors-mixed-up-en.webp' },
-      es: { asin: 'B0HHXNZ2YK', cover: '/covers/colors-mixed-up-es.webp' },
-      fr: { asin: 'B0HHYVZBHH', cover: '/covers/colors-mixed-up-fr.webp' },
+      es: { asin: 'B0HHXNZ2YK', marketplace: 'es', cover: '/covers/colors-mixed-up-es.webp' },
+      fr: { asin: 'B0HHYVZBHH', marketplace: 'fr', cover: '/covers/colors-mixed-up-fr.webp' },
     },
     featured: true,
     title: {
@@ -216,8 +216,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027003', cover: '/covers/rainbow-symphony-en.webp' },
-      es: { asin: 'B0HHVDPBLD', cover: '/covers/rainbow-symphony-es.webp' },
-      fr: { asin: 'B0HG5XPYTD', cover: '/covers/rainbow-symphony-fr.webp' },
+      es: { asin: 'B0HHVDPBLD', marketplace: 'es', cover: '/covers/rainbow-symphony-es.webp' },
+      fr: { asin: 'B0HG5XPYTD', marketplace: 'fr', cover: '/covers/rainbow-symphony-fr.webp' },
     },
     featured: true,
     title: {
@@ -329,8 +329,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972812', cover: '/covers/mayas-shadow-en.webp' },
-      es: { asin: '1996972804', cover: '/covers/mayas-shadow-es.webp' },
-      fr: { asin: '1996972820', cover: '/covers/mayas-shadow-fr.webp' },
+      es: { asin: '1996972804', marketplace: 'es', cover: '/covers/mayas-shadow-es.webp' },
+      fr: { asin: '1996972820', marketplace: 'fr', cover: '/covers/mayas-shadow-fr.webp' },
     },
     featured: true,
     title: {
@@ -387,8 +387,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972685', cover: '/covers/sparrow-saved-forest-en.webp' },
-      es: { asin: '1996972693', cover: '/covers/sparrow-saved-forest-es.webp' },
-      fr: { asin: '1996972707', cover: '/covers/sparrow-saved-forest-fr.webp' },
+      es: { asin: '1996972693', marketplace: 'es', cover: '/covers/sparrow-saved-forest-es.webp' },
+      fr: { asin: '1996972707', marketplace: 'fr', cover: '/covers/sparrow-saved-forest-fr.webp' },
     },
     title: {
       en: 'The Sparrow Who Saved the Forest',
@@ -442,8 +442,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972863', cover: '/covers/diegos-brave-leap-en.webp' },
-      es: { asin: '1996972871', cover: '/covers/diegos-brave-leap-es.webp' },
-      fr: { asin: '199697288X', cover: '/covers/diegos-brave-leap-fr.webp' },
+      es: { asin: '1996972871', marketplace: 'es', cover: '/covers/diegos-brave-leap-es.webp' },
+      fr: { asin: '199697288X', marketplace: 'fr', cover: '/covers/diegos-brave-leap-fr.webp' },
     },
     title: {
       en: "Diego's Brave Leap",
@@ -497,8 +497,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972774', cover: '/covers/butterfly-effect-en.webp' },
-      es: { asin: '1996972782', cover: '/covers/butterfly-effect-es.webp' },
-      fr: { asin: '1996972790', cover: '/covers/butterfly-effect-fr.webp' },
+      es: { asin: '1996972782', marketplace: 'es', cover: '/covers/butterfly-effect-es.webp' },
+      fr: { asin: '1996972790', marketplace: 'fr', cover: '/covers/butterfly-effect-fr.webp' },
     },
     title: {
       en: 'The Butterfly Effect',
@@ -554,7 +554,7 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '199697274X', cover: '/covers/emperors-true-treasure-en.webp' },
-      es: { asin: '1996972758', cover: '/covers/emperors-true-treasure-es.webp' },
+      es: { asin: '1996972758', marketplace: 'es', cover: '/covers/emperors-true-treasure-es.webp' },
       fr: { cover: '/covers/emperors-true-treasure-fr.webp' },
     },
     title: {
@@ -609,8 +609,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972715', cover: '/covers/crooked-little-apple-tree-en.webp' },
-      es: { asin: '1996972723', cover: '/covers/crooked-little-apple-tree-es.webp' },
-      fr: { asin: '1996972731', cover: '/covers/crooked-little-apple-tree-fr.webp' },
+      es: { asin: '1996972723', marketplace: 'es', cover: '/covers/crooked-little-apple-tree-es.webp' },
+      fr: { asin: '1996972731', marketplace: 'fr', cover: '/covers/crooked-little-apple-tree-fr.webp' },
     },
     title: {
       en: 'The Crooked Little Apple Tree',
@@ -666,8 +666,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972650', cover: '/covers/true-beauty-meadowbrook-en.webp' },
-      es: { asin: '1996972669', cover: '/covers/true-beauty-meadowbrook-es.webp' },
-      fr: { asin: '1996972677', cover: '/covers/true-beauty-meadowbrook-fr.webp' },
+      es: { asin: '1996972669', marketplace: 'es', cover: '/covers/true-beauty-meadowbrook-es.webp' },
+      fr: { asin: '1996972677', marketplace: 'fr', cover: '/covers/true-beauty-meadowbrook-fr.webp' },
     },
     title: {
       en: 'The True Beauty of Meadowbrook',
@@ -721,8 +721,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972898', cover: '/covers/sanding-block-en.webp' },
-      es: { asin: '1996972901', cover: '/covers/sanding-block-es.webp' },
-      fr: { asin: '199697291X', cover: '/covers/sanding-block-fr.webp' },
+      es: { asin: '1996972901', marketplace: 'es', cover: '/covers/sanding-block-es.webp' },
+      fr: { asin: '199697291X', marketplace: 'fr', cover: '/covers/sanding-block-fr.webp' },
     },
     title: {
       en: 'The Sanding Block',
@@ -778,8 +778,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027054', cover: '/covers/leo-and-the-wolf-en.webp' },
-      es: { asin: 'B0H6N6ZBRL', cover: '/covers/leo-and-the-wolf-es.webp' },
-      fr: { asin: 'B0HFCPRBVL', cover: '/covers/leo-and-the-wolf-fr.webp' },
+      es: { asin: 'B0H6N6ZBRL', marketplace: 'es', cover: '/covers/leo-and-the-wolf-es.webp' },
+      fr: { asin: 'B0HFCPRBVL', marketplace: 'fr', cover: '/covers/leo-and-the-wolf-fr.webp' },
     },
     title: {
       en: 'Leo and the Wolf',
@@ -833,8 +833,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027046', cover: '/covers/russet-the-fox-en.webp' },
-      es: { asin: 'B0H67H9F2W', cover: '/covers/russet-the-fox-es.webp' },
-      fr: { asin: 'B0HFCJ1TPG', cover: '/covers/russet-the-fox-fr.webp' },
+      es: { asin: 'B0H67H9F2W', marketplace: 'es', cover: '/covers/russet-the-fox-es.webp' },
+      fr: { asin: 'B0HFCJ1TPG', marketplace: 'fr', cover: '/covers/russet-the-fox-fr.webp' },
     },
     title: {
       en: 'Russet the Fox Learns a Lesson',
@@ -941,8 +941,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027062', cover: '/covers/heidis-journey-to-mastery-en.webp' },
-      es: { asin: '199702733X', cover: '/covers/heidis-journey-to-mastery-es.webp' },
-      fr: { asin: '1997027275', cover: '/covers/heidis-journey-to-mastery-fr.webp' },
+      es: { asin: '199702733X', marketplace: 'es', cover: '/covers/heidis-journey-to-mastery-es.webp' },
+      fr: { asin: '1997027275', marketplace: 'fr', cover: '/covers/heidis-journey-to-mastery-fr.webp' },
     },
     title: {
       en: "Heidi's Journey to Mastery",
@@ -1051,8 +1051,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027011', cover: '/covers/little-mapmaker-en.webp' },
-      es: { asin: '1997027399', cover: '/covers/little-mapmaker-es.webp' },
-      fr: { asin: 'B0HG3Z4SF8', cover: '/covers/little-mapmaker-fr.webp' },
+      es: { asin: '1997027399', marketplace: 'es', cover: '/covers/little-mapmaker-es.webp' },
+      fr: { asin: 'B0HG3Z4SF8', marketplace: 'fr', cover: '/covers/little-mapmaker-fr.webp' },
     },
     title: {
       en: 'The Little Mapmaker',
@@ -1106,8 +1106,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972936', cover: '/covers/pawa-rainbow-cloud-en.webp' },
-      es: { asin: '1996972944', cover: '/covers/pawa-rainbow-cloud-es.webp' },
-      fr: { asin: '1996972952', cover: '/covers/pawa-rainbow-cloud-fr.webp' },
+      es: { asin: '1996972944', marketplace: 'es', cover: '/covers/pawa-rainbow-cloud-es.webp' },
+      fr: { asin: '1996972952', marketplace: 'fr', cover: '/covers/pawa-rainbow-cloud-fr.webp' },
     },
     title: {
       en: 'Pawa and the Little Rainbow Cloud',
@@ -1161,8 +1161,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972839', cover: '/covers/miras-thousand-cubes-en.webp' },
-      es: { asin: '1996972847', cover: '/covers/miras-thousand-cubes-es.webp' },
-      fr: { asin: 'B0HFV1LKM4', cover: '/covers/miras-thousand-cubes-fr.webp' },
+      es: { asin: '1996972847', marketplace: 'es', cover: '/covers/miras-thousand-cubes-es.webp' },
+      fr: { asin: 'B0HFV1LKM4', marketplace: 'fr', cover: '/covers/miras-thousand-cubes-fr.webp' },
     },
     title: {
       en: "Mira's Thousand Cubes",
@@ -1216,8 +1216,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '199702702X', cover: '/covers/fig-trees-secret-en.webp' },
-      es: { asin: 'B0HHVVK17N', cover: '/covers/fig-trees-secret-es.webp' },
-      fr: { asin: 'B0HG3GF4ML', cover: '/covers/fig-trees-secret-fr.webp' },
+      es: { asin: 'B0HHVVK17N', marketplace: 'es', cover: '/covers/fig-trees-secret-es.webp' },
+      fr: { asin: 'B0HG3GF4ML', marketplace: 'fr', cover: '/covers/fig-trees-secret-fr.webp' },
     },
     title: {
       en: "The Fig Tree's Secret",
