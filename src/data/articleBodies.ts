@@ -62,6 +62,15 @@ export const ARTICLE_BODY_SLUGS: readonly string[] = [
   'bilingual-reading',
   'bedtime-reading-routine',
   'bilingual-flashcards',
+  // L-010 (2026-12-27): the guide layer is the only part of the site organic search
+  // actually finds. Over six months 'follow-up-activities' drew 87 visitors (ES 58,
+  // EN 29) while the other seven guides drew none into the top pages, and organic
+  // search out-delivered all organic social 63 to 36 in the last 30 days. These four
+  // extend the one shape that ranks: a specific parent moment, paired with a printable.
+  'questions-after-reading',
+  'same-book-again',
+  'word-games-no-materials',
+  'one-parent-one-language',
 ];
 
 // Hashed asset URLs, one per language (Vite emits the JSON as files, not modules).

@@ -210,6 +210,66 @@ export const resources: Resource[] = [
     },
   },
   {
+    id: 'article-questions-after-reading', kind: 'article', slug: 'questions-after-reading', minutes: 6, emoji: '💬',
+    relatedThemeIds: ['curiosity', 'creativity'], relatedResourceIds: ['download-follow-up-activities'],
+    categoryKey: 'readingTips', categoryColor: 'bg-blue-100 text-blue-700', popular: false,
+    title: {
+      en: '10 Questions to Ask After You Close the Book',
+      es: '10 preguntas para hacer al cerrar el cuento',
+      fr: '10 questions à poser une fois le livre refermé',
+    },
+    description: {
+      en: 'Ten questions that turn the last page into a conversation, and the ones to avoid.',
+      es: 'Diez preguntas que convierten la última página en una conversación, y las que conviene evitar.',
+      fr: 'Dix questions qui transforment la dernière page en conversation, et celles à éviter.',
+    },
+  },
+  {
+    id: 'article-same-book-again', kind: 'article', slug: 'same-book-again', minutes: 6, emoji: '🔁',
+    relatedThemeIds: ['curiosity'], relatedResourceIds: ['download-bedtime-routine'],
+    categoryKey: 'childDev', categoryColor: 'bg-green-100 text-green-700', popular: false,
+    title: {
+      en: 'When Your Child Wants the Same Book Again',
+      es: 'Cuando tu hijo quiere el mismo cuento otra vez',
+      fr: 'Quand votre enfant redemande le même livre',
+    },
+    description: {
+      en: 'Why the eleventh reading is where the learning happens, and how to stay sane.',
+      es: 'Por qué la undécima lectura es donde ocurre el aprendizaje, y cómo mantener la cordura.',
+      fr: 'Pourquoi la onzième lecture est celle qui apprend, et comment garder la tête froide.',
+    },
+  },
+  {
+    id: 'article-word-games-no-materials', kind: 'article', slug: 'word-games-no-materials', minutes: 6, emoji: '🚗',
+    relatedThemeIds: ['creativity', 'curiosity'], relatedResourceIds: ['download-bilingual-flashcards'],
+    categoryKey: 'activityIdeas', categoryColor: 'bg-orange-100 text-orange-700', popular: false,
+    title: {
+      en: '12 Word Games That Need Nothing But the Two of You',
+      es: '12 juegos de palabras que solo necesitan a los dos',
+      fr: '12 jeux de mots qui ne demandent que vous deux',
+    },
+    description: {
+      en: 'For the car, the queue and the ten minutes before dinner. No cards, no screen, no preparation.',
+      es: 'Para el coche, la cola y los diez minutos antes de cenar. Sin cartas, sin pantalla, sin preparar nada.',
+      fr: 'Pour la voiture, la file et les dix minutes avant le dîner. Sans cartes, sans écran, sans préparation.',
+    },
+  },
+  {
+    id: 'article-one-parent-one-language', kind: 'article', slug: 'one-parent-one-language', minutes: 7, emoji: '🗣️',
+    relatedThemeIds: ['heritage', 'diversity'], relatedResourceIds: ['download-parents-guide'],
+    categoryKey: 'engagement', categoryColor: 'bg-purple-100 text-purple-700', popular: false,
+    title: {
+      en: 'Raising a Bilingual Reader When Only One of You Speaks the Language',
+      es: 'Criar a un lector bilingüe cuando solo uno de los dos habla la lengua',
+      fr: 'Élever un lecteur bilingue quand un seul de vous deux parle la langue',
+    },
+    description: {
+      en: 'What actually carries the weight in a one-speaker household, and what you can stop worrying about.',
+      es: 'Qué sostiene de verdad el peso en una casa con un solo hablante, y qué puedes dejar de vigilar.',
+      fr: 'Ce qui porte vraiment le poids dans une maison à un seul locuteur, et ce qu’on peut cesser de surveiller.',
+    },
+  },
+  {
     id: 'article-bilingual-flashcards', kind: 'article', slug: 'bilingual-flashcards', minutes: 6, emoji: '🃏',
     relatedThemeIds: ['diversity', 'curiosity'], relatedResourceIds: ['download-bilingual-flashcards'],
     categoryKey: 'activityIdeas', categoryColor: 'bg-yellow-100 text-yellow-700', popular: false,
