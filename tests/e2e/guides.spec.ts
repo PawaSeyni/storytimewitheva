@@ -26,3 +26,17 @@ test('an unknown guide slug is a real 404', async ({ page }) => {
   await page.goto('/resources/no-such-guide');
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
 });
+
+test('the signup offers the guide’s own printable, follows a guide-to-guide click, and yields to ?lm=', async ({ page }) => {
+  const magnet = page.locator('#email-signup input[name="lead_magnet"]');
+  await page.goto('/resources/follow-up-activities');
+  await expect(magnet).toHaveValue('follow-up-activities');
+  await page.locator('nav[aria-labelledby="more-guides"] a[href="/resources/bilingual-reading/"]').click();
+  await expect(page.locator('h1')).toContainText(/bilingual/i);
+  await expect(magnet).toHaveValue('bilingual-flashcards');
+
+  await page.goto('/resources/follow-up-activities?lm=bedtime-routine');
+  await expect(magnet).toHaveValue('bedtime-routine');
+  await page.goto('/resources/follow-up-activities?lm=no-such-offer');
+  await expect(magnet).toHaveValue('follow-up-activities');
+});
