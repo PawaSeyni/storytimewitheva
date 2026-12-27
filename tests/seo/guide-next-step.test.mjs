@@ -72,7 +72,7 @@ test('guide next step — the follow-up activities guide links every classroom u
 });
 
 test('guide next step — every parent guide carries both blocks with a unit, a book and its printables, per locale', () => {
-  assert.equal(guides.length, 8);
+  assert.equal(guides.length, 12);
   for (const [loc, prefix] of Object.entries(LOCALES)) {
     for (const g of guides) {
       const route = `${prefix}/resources/${g.slug}`;

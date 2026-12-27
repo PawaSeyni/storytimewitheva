@@ -37,8 +37,18 @@ interface DemoPageProps {
   children: ReactNode;
 }
 
+/* L-010 (2026-12-27): activity pages are the site's third-biggest entry point
+   (19 of 133 entrances in the 30 days to 12/27, 14% of all traffic) and they were
+   rendering the signup with NO lead magnet attached, so the offer resolved to the
+   generic default and the page gave a visitor nothing specific to sign up for.
+   The follow-up-activities printable is the natural next step after playing an
+   activity, and it is the magnet the best-performing article on the site already
+   pairs with. A ?lm= deep link still wins, so pins and FB posts are unaffected. */
+const ACTIVITY_MAGNET = 'follow-up-activities';
+
 export default function DemoPage({ children }: DemoPageProps) {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
+  const lmParam = new URLSearchParams(search).get('lm');
   // pathname like "/activities/story-builder"
   const slug = pathname.split('/').filter(Boolean).pop() ?? '';
   const activity = useActivity(slug);
@@ -89,7 +99,7 @@ export default function DemoPage({ children }: DemoPageProps) {
       </div>
       {/* Activity pages were the one content type without the signup; the printable
           pack is the natural next step after playing. */}
-      {activity && <EmailSignup placement="activity" />}
+      {activity && <EmailSignup placement="activity" magnet={lmParam ?? ACTIVITY_MAGNET} />}
     </main>
   );
 }

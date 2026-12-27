@@ -2674,6 +2674,114 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://storytimewitheva.com/resources/questions-after-reading/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/questions-after-reading/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/es/resources/questions-after-reading/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/questions-after-reading/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/fr/resources/questions-after-reading/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/questions-after-reading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/questions-after-reading/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/resources/same-book-again/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/same-book-again/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/es/resources/same-book-again/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/same-book-again/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/fr/resources/same-book-again/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/same-book-again/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/same-book-again/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/resources/word-games-no-materials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/word-games-no-materials/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/es/resources/word-games-no-materials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/word-games-no-materials/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/fr/resources/word-games-no-materials/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/word-games-no-materials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/word-games-no-materials/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/resources/one-parent-one-language/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/one-parent-one-language/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/es/resources/one-parent-one-language/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/one-parent-one-language/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://storytimewitheva.com/fr/resources/one-parent-one-language/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://storytimewitheva.com/fr/resources/one-parent-one-language/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://storytimewitheva.com/resources/one-parent-one-language/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://storytimewitheva.com/resources/bilingual-flashcards/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://storytimewitheva.com/resources/bilingual-flashcards/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://storytimewitheva.com/es/resources/bilingual-flashcards/"/>

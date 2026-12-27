@@ -19,7 +19,7 @@ const bodyWords = (b) => {
 test('guides — every registered guide has a body in every language, and every body has a registry entry', () => {
   for (const g of guides) for (const lang of ['en', 'es', 'fr']) assert.ok(articleBody(g.slug, lang), `${g.slug}: no ${lang} body`);
   for (const slug of ARTICLE_BODY_SLUGS) assert.ok(guides.some((g) => g.slug === slug), `${slug}: body without a registry entry`);
-  assert.equal(guides.length, 8);
+  assert.equal(guides.length, 12);
 });
 
 test('guides — each body is at least 800 words in every language (DA-03)', () => {
