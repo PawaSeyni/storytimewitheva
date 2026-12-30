@@ -154,7 +154,7 @@ export const bookVocab: Record<string, VocabWord[]> = {
     { emoji: '🌉', en: 'bridge', es: 'puente', fr: 'pont' },
     { emoji: '🧹', en: 'broom', es: 'escoba', fr: 'balai' },
     { emoji: '⚙️', en: 'gear', es: 'engranaje', fr: 'engrenage' },
-    { emoji: '👴', en: 'grandpa', es: 'abuelo', fr: 'papi' },
+    { emoji: '🔩', en: 'screw', es: 'tornillo', fr: 'vis' },
     { emoji: '🌬️', en: 'wind', es: 'viento', fr: 'vent' },
   ],
   'cloud-collector': [

@@ -544,7 +544,7 @@ Theme: Patience and apprenticeship. Kit page: `/free/heidis-journey-to-mastery-c
 
 - [ ] **Approved**
 - **Title** (63/100): Free activity kit for "Heidi's Journey to Mastery", ages 5 to 9
-- **Description** (473/500): Seven-year-old Heidi dreams of inventions and expects gears and tools in her grandfather's workshop. He hands her a broom. A story about the patient road from dreaming to making. The free kit picks up where the book ends: a two-page story worksheet to print, Pixel's Story Quiz with pictures and a voice for children who don't read yet, and story-word flashcards in English, Spanish and French. Ages 5 to 9. Sent by email. #FreePrintables #PictureBooks #ReadAloud #Patience
+- **Description** (473/500): Seven-year-old Heidi dreams of inventions and expects gears and tools in Master Anders's workshop. He hands her a broom. A story about the patient road from dreaming to making. The free kit picks up where the book ends: a two-page story worksheet to print, Pixel's Story Quiz with pictures and a voice for children who don't read yet, and story-word flashcards in English, Spanish and French. Ages 5 to 9. Sent by email. #FreePrintables #PictureBooks #ReadAloud #Patience
 - **Link:** `https://storytimewitheva.com/free/heidis-journey-to-mastery-companion/?utm_source=pinterest&utm_medium=social&utm_campaign=kit_heidis-journey-to-mastery&utm_content=P-170`
 - **Image:** `/covers/heidis-journey-to-mastery-en.webp`. No existing pin PNG for this book and language.
 - **Board:** Free Printables for Kids
@@ -553,7 +553,7 @@ Theme: Patience and apprenticeship. Kit page: `/free/heidis-journey-to-mastery-c
 
 - [ ] **Approved**
 - **Title** (77/100): Actividades gratis para «El camino de Heidi hacia la maestría», de 5 a 9 años
-- **Description** (454/500): Heidi tiene siete años, sueña con inventos y espera engranajes y herramientas en el taller de su abuelo. Él le da una escoba. Un cuento sobre el camino paciente del soñar al hacer. Las actividades gratis siguen al cuento: una ficha de dos páginas para imprimir, el quiz de Pixel con dibujos y voz para quienes aún no leen, y tarjetas con las palabras del cuento en tres idiomas. De 5 a 9 años. Por correo. #ImprimiblesGratis #CuentosInfantiles #Paciencia
+- **Description** (454/500): Heidi tiene siete años, sueña con inventos y espera engranajes y herramientas en el taller del maestro Anders. Él le da una escoba. Un cuento sobre el camino paciente del soñar al hacer. Las actividades gratis siguen al cuento: una ficha de dos páginas para imprimir, el quiz de Pixel con dibujos y voz para quienes aún no leen, y tarjetas con las palabras del cuento en tres idiomas. De 5 a 9 años. Por correo. #ImprimiblesGratis #CuentosInfantiles #Paciencia
 - **Link:** `https://storytimewitheva.com/es/free/heidis-journey-to-mastery-companion/?utm_source=pinterest&utm_medium=social&utm_campaign=kit_heidis-journey-to-mastery&utm_content=P-144`
 - **Image:** `/covers/heidis-journey-to-mastery-es.webp`. No existing pin PNG for this book and language.
 - **Board:** Recursos Bilingües (Español)
@@ -562,7 +562,7 @@ Theme: Patience and apprenticeship. Kit page: `/free/heidis-journey-to-mastery-c
 
 - [ ] **Approved**
 - **Title** (79/100): Kit d'activités gratuit pour « Le chemin de Heidi vers la maîtrise », 5 à 9 ans
-- **Description** (489/500): Heidi a sept ans, rêve d'inventions et s'attend à des engrenages et des outils dans l'atelier de son grand-père. Il lui tend un balai. Un album sur la route patiente du rêve à la fabrication. Le kit gratuit prend le relais du livre : une fiche de lecture de deux pages à imprimer, le quiz de Pixel, images et voix pour les enfants qui ne lisent pas encore, et des cartes des mots de l'histoire en trois langues. Pour les 5 à 9 ans. Par e-mail. #ImprimablesGratuits #AlbumJeunesse #Patience
+- **Description** (489/500): Heidi a sept ans, rêve d'inventions et s'attend à des engrenages et des outils dans l'atelier de maître Anders. Il lui tend un balai. Un album sur la route patiente du rêve à la fabrication. Le kit gratuit prend le relais du livre : une fiche de lecture de deux pages à imprimer, le quiz de Pixel, images et voix pour les enfants qui ne lisent pas encore, et des cartes des mots de l'histoire en trois langues. Pour les 5 à 9 ans. Par e-mail. #ImprimablesGratuits #AlbumJeunesse #Patience
 - **Link:** `https://storytimewitheva.com/fr/free/heidis-journey-to-mastery-companion/?utm_source=pinterest&utm_medium=social&utm_campaign=kit_heidis-journey-to-mastery&utm_content=P-145`
 - **Image:** `/covers/heidis-journey-to-mastery-fr.webp`. No existing pin PNG for this book and language.
 - **Board:** Ressources Bilingues (Français)

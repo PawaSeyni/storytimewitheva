@@ -929,9 +929,9 @@ export const books: Book[] = [
         fr: "Heidi rêve de voitures solaires et de robots. Qu'inventerais-tu en premier ?",
       } },
       { stage: "during", prompt: {
-        en: "Her grandfather hands her a broom instead of tools. Does that seem fair to you?",
-        es: "Su abuelo le da una escoba en vez de herramientas. ¿Te parece justo?",
-        fr: "Son grand-père lui tend un balai au lieu d'outils. Cela te semble-t-il juste ?",
+        en: "Master Anders hands her a broom instead of tools. Does that seem fair to you?",
+        es: "El maestro Anders le da una escoba en vez de herramientas. ¿Te parece justo?",
+        fr: "Maître Anders lui tend un balai au lieu d'outils. Cela te semble-t-il juste ?",
       } },
       { stage: "after", prompt: {
         en: "Sweep, sort, watch, ask. Which of those would be hardest for you?",
@@ -955,14 +955,14 @@ export const books: Book[] = [
       fr: 'Un album illustré STEM inspirant sur la persévérance, la patience et l’apprentissage par la pratique – L’histoire d’une jeune inventrice et de son état d’esprit de croissance, pour les enfants de 5 à 9 ans',
     },
     description: {
-      en: "Seven-year-old Heidi dreams of inventions. Solar cars. Wind-turbine bridges. A small robot to clean the lake outside her grandfather Anders's workshop in Granholm. So when she finally crosses the threshold expecting gears and tools, she is surprised when he hands her a broom. Month after month, she sweeps. Then she sorts parts. Then she watches. Then she asks. A picture book about the slow patient road from dreaming to making.",
-      es: 'Heidi tiene siete años y sueña con inventos. Coches solares. Puentes con turbinas de viento. Un pequeño robot para limpiar el lago frente al taller de su abuelo Anders en Granholm. Por eso, cuando por fin cruza el umbral esperando engranajes y herramientas, se sorprende al recibir una escoba. Mes tras mes, barre. Luego clasifica piezas. Luego observa. Luego pregunta. Un álbum sobre el camino lento y paciente que va del soñar al hacer.',
-      fr: 'Heidi a sept ans et rêve d’inventions. De voitures solaires. De ponts à éoliennes. D’un petit robot pour nettoyer le lac devant l’atelier de son grand-père Anders à Granholm. Alors quand elle franchit enfin le seuil en s’attendant à des engrenages et à des outils, elle est surprise qu’il lui tende un balai. Mois après mois, elle balaie. Puis elle trie les pièces. Puis elle observe. Puis elle pose des questions. Un album sur la lente route patiente qui mène du rêve à la fabrication.',
+      en: "Seven-year-old Heidi dreams of inventions. Solar cars. Wind-turbine bridges. A small robot to clean the lake outside Master Anders's workshop in Granholm. So when she finally crosses the threshold expecting gears and tools, she is surprised when he hands her a broom. Month after month, she sweeps. Then she sorts parts. Then she watches. Then she asks. A picture book about the slow patient road from dreaming to making.",
+      es: 'Heidi tiene siete años y sueña con inventos. Coches solares. Puentes con turbinas de viento. Un pequeño robot para limpiar el lago frente al taller del maestro Anders en Granholm. Por eso, cuando por fin cruza el umbral esperando engranajes y herramientas, se sorprende al recibir una escoba. Mes tras mes, barre. Luego clasifica piezas. Luego observa. Luego pregunta. Un álbum sobre el camino lento y paciente que va del soñar al hacer.',
+      fr: 'Heidi a sept ans et rêve d’inventions. De voitures solaires. De ponts à éoliennes. D’un petit robot pour nettoyer le lac devant l’atelier de maître Anders à Granholm. Alors quand elle franchit enfin le seuil en s’attendant à des engrenages et à des outils, elle est surprise qu’il lui tende un balai. Mois après mois, elle balaie. Puis elle trie les pièces. Puis elle observe. Puis elle pose des questions. Un album sur la lente route patiente qui mène du rêve à la fabrication.',
     },
     seoDescription: {
-      en: "A STEM picture book about perseverance and growth mindset for ages 5–9. Heidi dreams of inventions, but her grandfather first hands her a broom.",
-      es: "Un álbum STEM sobre la perseverancia y la mentalidad de crecimiento, de 5 a 9 años. Heidi sueña con inventos, pero su abuelo primero le da una escoba.",
-      fr: "Un album STEM sur la persévérance et l'état d'esprit de croissance, de 5 à 9 ans. Heidi rêve d'inventions, mais son grand-père lui tend d'abord un balai.",
+      en: "A STEM picture book about perseverance and growth mindset for ages 5–9. Heidi dreams of inventions, but Master Anders first hands her a broom.",
+      es: "Un álbum STEM sobre la perseverancia y la mentalidad de crecimiento, de 5 a 9 años. Heidi sueña con inventos, pero el maestro Anders primero le da una escoba.",
+      fr: "Un album STEM sur la persévérance et l'état d'esprit de croissance, de 5 à 9 ans. Heidi rêve d'inventions, mais maître Anders lui tend d'abord un balai.",
     },
     theme: {
       en: 'Patience and apprenticeship',

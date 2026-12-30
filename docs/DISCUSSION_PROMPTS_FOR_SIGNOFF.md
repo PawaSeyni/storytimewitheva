@@ -188,7 +188,7 @@ resources to feel specific.
 | Stage | EN | FR | ES |
 |---|---|---|---|
 | `before` | Heidi dreams of building solar cars and robots. What would you invent first? | Heidi rêve de voitures solaires et de robots. Qu'inventerais-tu en premier ? | Heidi sueña con coches solares y robots. ¿Qué inventarías tú primero? |
-| `during` | Her grandfather hands her a broom instead of tools. Does that seem fair to you? | Son grand-père lui tend un balai au lieu d'outils. Cela te semble-t-il juste ? | Su abuelo le da una escoba en vez de herramientas. ¿Te parece justo? |
+| `during` | Master Anders hands her a broom instead of tools. Does that seem fair to you? | Maître Anders lui tend un balai au lieu d'outils. Cela te semble-t-il juste ? | El maestro Anders le da una escoba en vez de herramientas. ¿Te parece justo? |
 | `after` | Sweep, sort, watch, ask. Which of those would be hardest for you? | Balayer, trier, observer, demander. Lequel serait le plus difficile pour toi ? | Barrer, ordenar, observar, preguntar. ¿Cuál te costaría más? |
 
 ## The Cloud Collector
