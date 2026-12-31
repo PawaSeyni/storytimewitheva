@@ -627,3 +627,17 @@ CI's audit gate started failing on 15 December for every PR: two new advisories,
 ### Pass 28: Vite 8.4.4 (security)
 
 A new critical advisory (GHSA-p4f5-76q4-ffq7, published 16 December) affects Vite 8.3.0 to 8.3.6: a network-exposed **development server** permits remote code execution. The production site is a static build and never runs that server, but `vite.config.ts` sets the dev server to `host: '0.0.0.0'`, which is the exposed case, and the audit gate blocked every PR. Vite was moved from 8.3.6 to **8.4.4** (minor). Vite 8.4's bundler folded the shared data chunks into the entry (118 to 172 KB, over its 140 KB budget, while what a page downloads stayed the same); `build.rolldownOptions.output.codeSplitting` groups now keep `books.data` and the taxonomy data in their own chunks, as before, so content edits don't invalidate the cached entry. Entry 117 KB, heaviest page 192 KB, `npm audit` 0 vulnerabilities, all tests pass.
+
+### Pass 29: kit pages, signup form above the fold on phones
+
+All 20 kit pages (`/[lang]/free/<book>-companion/`) were opened in English, Spanish and French on a phone (Pixel 7, 412 × 839). The 60 pages all load (median about 1.1 s), have the right `lang`, cover, translated button and no console errors, and an intercepted submit sends the right `lead_magnet` (`<book>-companion`), language and UTM. One problem held signups back: the large gift emoji, a 256 px cover and the five-item "what's inside" list came before the form, so **the email field started 929 to 1,013 px down and the button ended 1,037 to 1,121 px down on all 60 pages**, below the fold. A visitor from a pin had to scroll past the list to find the form.
+
+`EmailSignup` with `placement="landing"` now has a compact phone layout: tighter padding, no gift emoji, a smaller title and a 144 px cover, and the list moves below the form (on short screens, under 700 px tall, the cover moves there too). Tablet and desktop layouts are unchanged, and so are the other placements. Measured on the built site:
+
+| Device | Button above the fold | Lowest button bottom |
+|---|---|---|
+| Pixel 7 (839 px tall) | 60 of 60 | 685 px |
+| iPhone SE (568 px tall) | 60 of 60 | 549 px |
+| Desktop 1366 × 800 | 0 of 60 (unchanged) | 981 px |
+
+On desktop the form still starts below the fold (the blurb and the 320 px cover come first); a two-column layout there is a possible follow-up.

@@ -707,6 +707,7 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
   const [utm] = useState(readUtm);
   const offer = magnet.copy[language] ?? magnet.copy.en;
   const preview = magnet.previewFor?.[language] ?? magnet.preview;
+  const landing = placement === 'landing';
   const successRef = useRef<HTMLParagraphElement>(null);
   const sectionRef = useRef<HTMLElement>(null);
   const hpRef = useRef<HTMLInputElement>(null); // honeypot; real users never fill it
@@ -808,21 +809,25 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
   };
 
   return (
-    <section ref={sectionRef} id="email-signup" data-signup-inline={inline || undefined} className={`scroll-mt-24 bg-linear-to-r from-purple-600 via-purple-700 to-pink-600 ${inline ? 'rounded-3xl px-5 py-7 sm:px-8' : 'py-16 px-4'}`}>
-      <div className="max-w-2xl mx-auto text-center">
+    <section ref={sectionRef} id="email-signup" data-signup-inline={inline || undefined} className={`scroll-mt-24 bg-linear-to-r from-purple-600 via-purple-700 to-pink-600 ${inline ? 'rounded-3xl px-5 py-7 sm:px-8' : landing ? 'px-4 py-6 md:py-16' : 'py-16 px-4'}`}>
+      {/* On a /free/ landing page on a phone, the form has to be on the first screen (kit-page
+          check 2026-12-16: it started 930 to 1,013 px down an 839 px screen). There, the gift
+          icon is hidden, the title and cover shrink, and the bullets move below the form with
+          CSS order; desktop and the other placements are unchanged. */}
+      <div className={`max-w-2xl mx-auto text-center ${landing ? 'flex flex-col md:block' : ''}`}>
         {!inline && showContext && CONTEXT_LINE[placement][language] && (
           <p className="text-purple-100 text-sm font-semibold mb-3" data-signup-context={placement}>{CONTEXT_LINE[placement][language]}</p>
         )}
-        {!inline && <div className="text-5xl mb-4">🎁</div>}
+        {!inline && <div className={`text-5xl mb-4 ${landing ? 'hidden md:block' : ''}`}>🎁</div>}
         {/* Headline/blurb/bullets/CTA all come from the resolved magnet's copy
             (`offer`). On a `?lm=` deep link that's the requested magnet; with no
             `?lm=` it's DEFAULT_MAGNET (the bundle) — so the organic homepage
             signup stays coherent with what it actually delivers, instead of
             pairing the bundle headline with a generic newsletter blurb. */}
-        <h2 className={`font-bold text-white mb-3 ${inline ? 'text-2xl leading-tight' : 'text-3xl md:text-4xl'}`}>
+        <h2 className={`font-bold text-white mb-3 ${inline ? 'text-2xl leading-tight' : landing ? 'text-2xl md:text-4xl' : 'text-3xl md:text-4xl'}`}>
           {offer.title}
         </h2>
-        <p className={`text-purple-100 ${inline ? 'text-base mb-5' : 'text-lg mb-6'}`}>{offer.blurb}</p>
+        <p className={`text-purple-100 ${inline ? 'text-base mb-5' : landing ? 'text-base md:text-lg mb-4 md:mb-6' : 'text-lg mb-6'}`}>{offer.blurb}</p>
 
         {/* Product shot, so the visitor sees the thing the pin promised before
             being asked for an email. Only rendered when art exists. */}
@@ -834,12 +839,12 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
             height={magnet.previewFor ? COVER_DIMS.h : PREVIEW_DIMS[preview]?.h ?? 639}
             loading="eager"
             decoding="async"
-            className="mx-auto mb-6 w-64 md:w-80 rounded-2xl shadow-2xl ring-1 ring-white/20"
+            className={`mx-auto rounded-2xl shadow-2xl ring-1 ring-white/20 ${landing ? 'mb-4 md:mb-6 w-36 md:w-80 [@media(max-height:700px)]:order-last [@media(max-height:700px)]:mt-6 md:[@media(max-height:700px)]:order-none md:[@media(max-height:700px)]:mt-0' : 'mb-6 w-64 md:w-80'}`}
           />
         )}
 
         {!inline && (
-          <ul className="text-left inline-block text-purple-100 text-sm mb-8 space-y-2">
+          <ul className={`text-left inline-block text-purple-100 text-sm space-y-2 ${landing ? 'order-last mt-6 mb-0 md:mt-0 md:mb-8 self-center' : 'mb-8'}`}>
             {offer.bullets.map((item, i) => (
               <li key={i} className="flex items-start gap-2">{item}</li>
             ))}
