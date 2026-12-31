@@ -89,7 +89,7 @@ export const storyDice: Record<string, DiceFaces> = {
   },
   'heidis-journey-to-mastery': {
     character: { en: 'Heidi, who dreams of inventions', es: 'Heidi, que sueña con inventos', fr: 'Heidi, qui rêve d’inventions' },
-    setting: { en: 'Grandpa Anders’s workshop in Granholm', es: 'el taller del abuelo Anders', fr: 'l’atelier de grand-père Anders' },
+    setting: { en: 'Master Anders’s workshop in Granholm', es: 'el taller del maestro Anders', fr: 'l’atelier de maître Anders' },
     problem: { en: 'she gets a broom, not tools', es: 'recibe una escoba, no herramientas', fr: 'elle reçoit un balai, pas d’outils' },
   },
   'cloud-collector': {
