@@ -9,7 +9,7 @@
 |---|---|---|
 | Books | 20 | 20 with related activities, 20 with related books, 20 with discussion prompts (60 prompts) |
 | Activities | 53 | 12 games, 41 in-app |
-| Resources | 12 | download 4, article 8 |
+| Resources | 16 | download 4, article 12 |
 | Collections | 20 | theme 11, age 3, educator 3, seasonal 3; 20 published; 20 routable |
 | Journeys | 3 | 3 published, 15 steps |
 | Learning packs | 2 | 2 published |
@@ -76,6 +76,10 @@
 | article-perfect-reading-environment | emotions, wonder | download-bedtime-routine |
 | article-bilingual-reading | diversity, heritage | download-bilingual-flashcards, download-parents-guide |
 | article-bedtime-reading-routine | wonder, emotions | download-bedtime-routine |
+| article-questions-after-reading | curiosity, creativity | download-follow-up-activities |
+| article-same-book-again | curiosity | download-bedtime-routine |
+| article-word-games-no-materials | creativity, curiosity | download-bilingual-flashcards |
+| article-one-parent-one-language | heritage, diversity | download-parents-guide |
 | article-bilingual-flashcards | diversity, curiosity | download-bilingual-flashcards |
 
 ## Downloads on disk

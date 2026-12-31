@@ -33,6 +33,10 @@ export interface Edition {
   /** ASIN of this language's own Amazon product, if it has one. Absent → the Buy
    *  CTA for this language falls back to the English edition. */
   asin?: string;
+  /** Amazon marketplace for this edition. Defaults to the US storefront. */
+  marketplace?: 'com' | 'es' | 'fr';
+  /** Format of the linked edition, when explicitly identified. */
+  format?: 'kindle' | 'paperback';
   /** Cover image for this language (self-hosted path or absolute URL). Absent →
    *  falls back to the English cover. */
   cover?: string;
@@ -156,8 +160,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027038', cover: '/covers/colors-mixed-up-en.webp' },
-      es: { asin: 'B0HHXNZ2YK', cover: '/covers/colors-mixed-up-es.webp' },
-      fr: { asin: 'B0HHYVZBHH', cover: '/covers/colors-mixed-up-fr.webp' },
+      es: { asin: 'B0HHXNZ2YK', marketplace: 'es', cover: '/covers/colors-mixed-up-es.webp' },
+      fr: { asin: 'B0HHYVZBHH', marketplace: 'fr', cover: '/covers/colors-mixed-up-fr.webp' },
     },
     featured: true,
     title: {
@@ -212,8 +216,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027003', cover: '/covers/rainbow-symphony-en.webp' },
-      es: { asin: 'B0HHVDPBLD', cover: '/covers/rainbow-symphony-es.webp' },
-      fr: { asin: 'B0HG5XPYTD', cover: '/covers/rainbow-symphony-fr.webp' },
+      es: { asin: 'B0HHVDPBLD', marketplace: 'es', cover: '/covers/rainbow-symphony-es.webp' },
+      fr: { asin: 'B0HG5XPYTD', marketplace: 'fr', cover: '/covers/rainbow-symphony-fr.webp' },
     },
     featured: true,
     title: {
@@ -268,8 +272,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972995', cover: '/covers/tower-touched-sky-en.webp' },
-      es: { asin: 'B0HHW37V6W', cover: '/covers/tower-touched-sky-es.webp' },
-      fr: { asin: 'B0HG3G7MNQ', cover: '/covers/tower-touched-sky-fr.webp' },
+      es: { asin: 'B0HHW37V6W', marketplace: 'es', format: 'kindle', cover: '/covers/tower-touched-sky-es.webp' },
+      fr: { asin: 'B0HG3G7MNQ', marketplace: 'fr', format: 'paperback', cover: '/covers/tower-touched-sky-fr.webp' },
     },
     title: {
       en: 'The Tower That Touched the Sky',
@@ -325,8 +329,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972812', cover: '/covers/mayas-shadow-en.webp' },
-      es: { asin: '1996972804', cover: '/covers/mayas-shadow-es.webp' },
-      fr: { asin: '1996972820', cover: '/covers/mayas-shadow-fr.webp' },
+      es: { asin: '1996972804', marketplace: 'es', cover: '/covers/mayas-shadow-es.webp' },
+      fr: { asin: '1996972820', marketplace: 'fr', cover: '/covers/mayas-shadow-fr.webp' },
     },
     featured: true,
     title: {
@@ -383,8 +387,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972685', cover: '/covers/sparrow-saved-forest-en.webp' },
-      es: { asin: '1996972693', cover: '/covers/sparrow-saved-forest-es.webp' },
-      fr: { asin: '1996972707', cover: '/covers/sparrow-saved-forest-fr.webp' },
+      es: { asin: '1996972693', marketplace: 'es', cover: '/covers/sparrow-saved-forest-es.webp' },
+      fr: { asin: '1996972707', marketplace: 'fr', cover: '/covers/sparrow-saved-forest-fr.webp' },
     },
     title: {
       en: 'The Sparrow Who Saved the Forest',
@@ -438,8 +442,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972863', cover: '/covers/diegos-brave-leap-en.webp' },
-      es: { asin: '1996972871', cover: '/covers/diegos-brave-leap-es.webp' },
-      fr: { asin: '199697288X', cover: '/covers/diegos-brave-leap-fr.webp' },
+      es: { asin: '1996972871', marketplace: 'es', cover: '/covers/diegos-brave-leap-es.webp' },
+      fr: { asin: '199697288X', marketplace: 'fr', cover: '/covers/diegos-brave-leap-fr.webp' },
     },
     title: {
       en: "Diego's Brave Leap",
@@ -493,8 +497,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972774', cover: '/covers/butterfly-effect-en.webp' },
-      es: { asin: '1996972782', cover: '/covers/butterfly-effect-es.webp' },
-      fr: { asin: '1996972790', cover: '/covers/butterfly-effect-fr.webp' },
+      es: { asin: '1996972782', marketplace: 'es', cover: '/covers/butterfly-effect-es.webp' },
+      fr: { asin: '1996972790', marketplace: 'fr', cover: '/covers/butterfly-effect-fr.webp' },
     },
     title: {
       en: 'The Butterfly Effect',
@@ -550,7 +554,7 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '199697274X', cover: '/covers/emperors-true-treasure-en.webp' },
-      es: { asin: '1996972758', cover: '/covers/emperors-true-treasure-es.webp' },
+      es: { asin: '1996972758', marketplace: 'es', cover: '/covers/emperors-true-treasure-es.webp' },
       fr: { cover: '/covers/emperors-true-treasure-fr.webp' },
     },
     title: {
@@ -605,8 +609,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972715', cover: '/covers/crooked-little-apple-tree-en.webp' },
-      es: { asin: '1996972723', cover: '/covers/crooked-little-apple-tree-es.webp' },
-      fr: { asin: '1996972731', cover: '/covers/crooked-little-apple-tree-fr.webp' },
+      es: { asin: '1996972723', marketplace: 'es', cover: '/covers/crooked-little-apple-tree-es.webp' },
+      fr: { asin: '1996972731', marketplace: 'fr', cover: '/covers/crooked-little-apple-tree-fr.webp' },
     },
     title: {
       en: 'The Crooked Little Apple Tree',
@@ -662,8 +666,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972650', cover: '/covers/true-beauty-meadowbrook-en.webp' },
-      es: { asin: '1996972669', cover: '/covers/true-beauty-meadowbrook-es.webp' },
-      fr: { asin: '1996972677', cover: '/covers/true-beauty-meadowbrook-fr.webp' },
+      es: { asin: '1996972669', marketplace: 'es', cover: '/covers/true-beauty-meadowbrook-es.webp' },
+      fr: { asin: '1996972677', marketplace: 'fr', cover: '/covers/true-beauty-meadowbrook-fr.webp' },
     },
     title: {
       en: 'The True Beauty of Meadowbrook',
@@ -717,8 +721,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972898', cover: '/covers/sanding-block-en.webp' },
-      es: { asin: '1996972901', cover: '/covers/sanding-block-es.webp' },
-      fr: { asin: '199697291X', cover: '/covers/sanding-block-fr.webp' },
+      es: { asin: '1996972901', marketplace: 'es', cover: '/covers/sanding-block-es.webp' },
+      fr: { asin: '199697291X', marketplace: 'fr', cover: '/covers/sanding-block-fr.webp' },
     },
     title: {
       en: 'The Sanding Block',
@@ -774,8 +778,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027054', cover: '/covers/leo-and-the-wolf-en.webp' },
-      es: { asin: 'B0H6N6ZBRL', cover: '/covers/leo-and-the-wolf-es.webp' },
-      fr: { asin: 'B0HFCPRBVL', cover: '/covers/leo-and-the-wolf-fr.webp' },
+      es: { asin: 'B0H6N6ZBRL', marketplace: 'es', cover: '/covers/leo-and-the-wolf-es.webp' },
+      fr: { asin: 'B0HFCPRBVL', marketplace: 'fr', cover: '/covers/leo-and-the-wolf-fr.webp' },
     },
     title: {
       en: 'Leo and the Wolf',
@@ -829,8 +833,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027046', cover: '/covers/russet-the-fox-en.webp' },
-      es: { asin: 'B0H67H9F2W', cover: '/covers/russet-the-fox-es.webp' },
-      fr: { asin: 'B0HFCJ1TPG', cover: '/covers/russet-the-fox-fr.webp' },
+      es: { asin: 'B0H67H9F2W', marketplace: 'es', cover: '/covers/russet-the-fox-es.webp' },
+      fr: { asin: 'B0HFCJ1TPG', marketplace: 'fr', cover: '/covers/russet-the-fox-fr.webp' },
     },
     title: {
       en: 'Russet the Fox Learns a Lesson',
@@ -925,9 +929,9 @@ export const books: Book[] = [
         fr: "Heidi rêve de voitures solaires et de robots. Qu'inventerais-tu en premier ?",
       } },
       { stage: "during", prompt: {
-        en: "Her grandfather hands her a broom instead of tools. Does that seem fair to you?",
-        es: "Su abuelo le da una escoba en vez de herramientas. ¿Te parece justo?",
-        fr: "Son grand-père lui tend un balai au lieu d'outils. Cela te semble-t-il juste ?",
+        en: "Master Anders hands her a broom instead of tools. Does that seem fair to you?",
+        es: "El maestro Anders le da una escoba en vez de herramientas. ¿Te parece justo?",
+        fr: "Maître Anders lui tend un balai au lieu d'outils. Cela te semble-t-il juste ?",
       } },
       { stage: "after", prompt: {
         en: "Sweep, sort, watch, ask. Which of those would be hardest for you?",
@@ -937,8 +941,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027062', cover: '/covers/heidis-journey-to-mastery-en.webp' },
-      es: { asin: '199702733X', cover: '/covers/heidis-journey-to-mastery-es.webp' },
-      fr: { asin: '1997027275', cover: '/covers/heidis-journey-to-mastery-fr.webp' },
+      es: { asin: '199702733X', marketplace: 'es', cover: '/covers/heidis-journey-to-mastery-es.webp' },
+      fr: { asin: '1997027275', marketplace: 'fr', cover: '/covers/heidis-journey-to-mastery-fr.webp' },
     },
     title: {
       en: "Heidi's Journey to Mastery",
@@ -951,14 +955,14 @@ export const books: Book[] = [
       fr: 'Un album illustré STEM inspirant sur la persévérance, la patience et l’apprentissage par la pratique – L’histoire d’une jeune inventrice et de son état d’esprit de croissance, pour les enfants de 5 à 9 ans',
     },
     description: {
-      en: "Seven-year-old Heidi dreams of inventions. Solar cars. Wind-turbine bridges. A small robot to clean the lake outside her grandfather Anders's workshop in Granholm. So when she finally crosses the threshold expecting gears and tools, she is surprised when he hands her a broom. Month after month, she sweeps. Then she sorts parts. Then she watches. Then she asks. A picture book about the slow patient road from dreaming to making.",
-      es: 'Heidi tiene siete años y sueña con inventos. Coches solares. Puentes con turbinas de viento. Un pequeño robot para limpiar el lago frente al taller de su abuelo Anders en Granholm. Por eso, cuando por fin cruza el umbral esperando engranajes y herramientas, se sorprende al recibir una escoba. Mes tras mes, barre. Luego clasifica piezas. Luego observa. Luego pregunta. Un álbum sobre el camino lento y paciente que va del soñar al hacer.',
-      fr: 'Heidi a sept ans et rêve d’inventions. De voitures solaires. De ponts à éoliennes. D’un petit robot pour nettoyer le lac devant l’atelier de son grand-père Anders à Granholm. Alors quand elle franchit enfin le seuil en s’attendant à des engrenages et à des outils, elle est surprise qu’il lui tende un balai. Mois après mois, elle balaie. Puis elle trie les pièces. Puis elle observe. Puis elle pose des questions. Un album sur la lente route patiente qui mène du rêve à la fabrication.',
+      en: "Seven-year-old Heidi dreams of inventions. Solar cars. Wind-turbine bridges. A small robot to clean the lake outside Master Anders's workshop in Granholm. So when she finally crosses the threshold expecting gears and tools, she is surprised when he hands her a broom. Month after month, she sweeps. Then she sorts parts. Then she watches. Then she asks. A picture book about the slow patient road from dreaming to making.",
+      es: 'Heidi tiene siete años y sueña con inventos. Coches solares. Puentes con turbinas de viento. Un pequeño robot para limpiar el lago frente al taller del maestro Anders en Granholm. Por eso, cuando por fin cruza el umbral esperando engranajes y herramientas, se sorprende al recibir una escoba. Mes tras mes, barre. Luego clasifica piezas. Luego observa. Luego pregunta. Un álbum sobre el camino lento y paciente que va del soñar al hacer.',
+      fr: 'Heidi a sept ans et rêve d’inventions. De voitures solaires. De ponts à éoliennes. D’un petit robot pour nettoyer le lac devant l’atelier de maître Anders à Granholm. Alors quand elle franchit enfin le seuil en s’attendant à des engrenages et à des outils, elle est surprise qu’il lui tende un balai. Mois après mois, elle balaie. Puis elle trie les pièces. Puis elle observe. Puis elle pose des questions. Un album sur la lente route patiente qui mène du rêve à la fabrication.',
     },
     seoDescription: {
-      en: "A STEM picture book about perseverance and growth mindset for ages 5–9. Heidi dreams of inventions, but her grandfather first hands her a broom.",
-      es: "Un álbum STEM sobre la perseverancia y la mentalidad de crecimiento, de 5 a 9 años. Heidi sueña con inventos, pero su abuelo primero le da una escoba.",
-      fr: "Un album STEM sur la persévérance et l'état d'esprit de croissance, de 5 à 9 ans. Heidi rêve d'inventions, mais son grand-père lui tend d'abord un balai.",
+      en: "A STEM picture book about perseverance and growth mindset for ages 5–9. Heidi dreams of inventions, but Master Anders first hands her a broom.",
+      es: "Un álbum STEM sobre la perseverancia y la mentalidad de crecimiento, de 5 a 9 años. Heidi sueña con inventos, pero el maestro Anders primero le da una escoba.",
+      fr: "Un album STEM sur la persévérance et l'état d'esprit de croissance, de 5 à 9 ans. Heidi rêve d'inventions, mais maître Anders lui tend d'abord un balai.",
     },
     theme: {
       en: 'Patience and apprenticeship',
@@ -992,8 +996,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972979', cover: '/covers/cloud-collector-en.webp' },
-      es: { asin: 'B0GX32FKCB', cover: '/covers/cloud-collector-es.webp' },
-      fr: { asin: '1996972987', cover: '/covers/cloud-collector-fr.webp' },
+      es: { asin: 'B0HHY3VBL5', marketplace: 'es', cover: '/covers/cloud-collector-es.webp' },
+      fr: { asin: '1996972987', marketplace: 'fr', cover: '/covers/cloud-collector-fr.webp' },
     },
     title: {
       en: 'The Cloud Collector',
@@ -1047,8 +1051,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1997027011', cover: '/covers/little-mapmaker-en.webp' },
-      es: { asin: '1997027399', cover: '/covers/little-mapmaker-es.webp' },
-      fr: { asin: 'B0HG3Z4SF8', cover: '/covers/little-mapmaker-fr.webp' },
+      es: { asin: '1997027399', marketplace: 'es', cover: '/covers/little-mapmaker-es.webp' },
+      fr: { asin: 'B0HG3Z4SF8', marketplace: 'fr', cover: '/covers/little-mapmaker-fr.webp' },
     },
     title: {
       en: 'The Little Mapmaker',
@@ -1102,8 +1106,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972936', cover: '/covers/pawa-rainbow-cloud-en.webp' },
-      es: { asin: '1996972944', cover: '/covers/pawa-rainbow-cloud-es.webp' },
-      fr: { asin: '1996972952', cover: '/covers/pawa-rainbow-cloud-fr.webp' },
+      es: { asin: '1996972944', marketplace: 'es', cover: '/covers/pawa-rainbow-cloud-es.webp' },
+      fr: { asin: '1996972952', marketplace: 'fr', cover: '/covers/pawa-rainbow-cloud-fr.webp' },
     },
     title: {
       en: 'Pawa and the Little Rainbow Cloud',
@@ -1157,8 +1161,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '1996972839', cover: '/covers/miras-thousand-cubes-en.webp' },
-      es: { asin: '1996972847', cover: '/covers/miras-thousand-cubes-es.webp' },
-      fr: { asin: 'B0HFV1LKM4', cover: '/covers/miras-thousand-cubes-fr.webp' },
+      es: { asin: '1996972847', marketplace: 'es', cover: '/covers/miras-thousand-cubes-es.webp' },
+      fr: { asin: 'B0HFV1LKM4', marketplace: 'fr', cover: '/covers/miras-thousand-cubes-fr.webp' },
     },
     title: {
       en: "Mira's Thousand Cubes",
@@ -1212,8 +1216,8 @@ export const books: Book[] = [
     ],
     editions: {
       en: { asin: '199702702X', cover: '/covers/fig-trees-secret-en.webp' },
-      es: { asin: 'B0HHVVK17N', cover: '/covers/fig-trees-secret-es.webp' },
-      fr: { asin: 'B0HG3GF4ML', cover: '/covers/fig-trees-secret-fr.webp' },
+      es: { asin: 'B0HHVVK17N', marketplace: 'es', cover: '/covers/fig-trees-secret-es.webp' },
+      fr: { asin: 'B0HG3GF4ML', marketplace: 'fr', cover: '/covers/fig-trees-secret-fr.webp' },
     },
     title: {
       en: "The Fig Tree's Secret",

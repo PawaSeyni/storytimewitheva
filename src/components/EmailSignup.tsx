@@ -689,7 +689,9 @@ const CONTINUE_COPY: Record<Language, { heading: string; all: string }> = {
   fr: { heading: 'Et maintenant : des histoires à lire avec vos fiches', all: 'Voir tous les livres' },
 };
 
-export default function EmailSignup({ magnet: magnetSlug, placement = 'home' }: { magnet?: string; placement?: SignupPlacement } = {}) {
+/** `inline` is the compact card for use inside an article body: the offer and the form,
+ *  without the full-width band, the bullets or the large product shot. */
+export default function EmailSignup({ magnet: magnetSlug, placement = 'home', inline = false }: { magnet?: string; placement?: SignupPlacement; inline?: boolean } = {}) {
   const [firstName, setFirstName] = useState('');
   const [email, setEmail] = useState('');
   // A pre-hydration native submit posts to the function, which 303-redirects back with
@@ -807,29 +809,29 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home' }: 
   };
 
   return (
-    <section ref={sectionRef} id="email-signup" className={`scroll-mt-24 bg-linear-to-r from-purple-600 via-purple-700 to-pink-600 px-4 ${landing ? 'py-6 md:py-16' : 'py-16'}`}>
+    <section ref={sectionRef} id="email-signup" data-signup-inline={inline || undefined} className={`scroll-mt-24 bg-linear-to-r from-purple-600 via-purple-700 to-pink-600 ${inline ? 'rounded-3xl px-5 py-7 sm:px-8' : landing ? 'px-4 py-6 md:py-16' : 'py-16 px-4'}`}>
       {/* On a /free/ landing page on a phone, the form has to be on the first screen (kit-page
           check 2026-12-16: it started 930 to 1,013 px down an 839 px screen). There, the gift
           icon is hidden, the title and cover shrink, and the bullets move below the form with
           CSS order; desktop and the other placements are unchanged. */}
       <div className={`max-w-2xl mx-auto text-center ${landing ? 'flex flex-col md:block' : ''}`}>
-        {showContext && CONTEXT_LINE[placement][language] && (
+        {!inline && showContext && CONTEXT_LINE[placement][language] && (
           <p className="text-purple-100 text-sm font-semibold mb-3" data-signup-context={placement}>{CONTEXT_LINE[placement][language]}</p>
         )}
-        <div className={`text-5xl mb-4 ${landing ? 'hidden md:block' : ''}`}>🎁</div>
+        {!inline && <div className={`text-5xl mb-4 ${landing ? 'hidden md:block' : ''}`}>🎁</div>}
         {/* Headline/blurb/bullets/CTA all come from the resolved magnet's copy
             (`offer`). On a `?lm=` deep link that's the requested magnet; with no
             `?lm=` it's DEFAULT_MAGNET (the bundle) — so the organic homepage
             signup stays coherent with what it actually delivers, instead of
             pairing the bundle headline with a generic newsletter blurb. */}
-        <h2 className={`${landing ? 'text-2xl' : 'text-3xl'} md:text-4xl font-bold text-white mb-3`}>
+        <h2 className={`font-bold text-white mb-3 ${inline ? 'text-2xl leading-tight' : landing ? 'text-2xl md:text-4xl' : 'text-3xl md:text-4xl'}`}>
           {offer.title}
         </h2>
-        <p className={`text-purple-100 ${landing ? 'text-base md:text-lg mb-4 md:mb-6' : 'text-lg mb-6'}`}>{offer.blurb}</p>
+        <p className={`text-purple-100 ${inline ? 'text-base mb-5' : landing ? 'text-base md:text-lg mb-4 md:mb-6' : 'text-lg mb-6'}`}>{offer.blurb}</p>
 
         {/* Product shot, so the visitor sees the thing the pin promised before
             being asked for an email. Only rendered when art exists. */}
-        {focused && preview && (
+        {!inline && focused && preview && (
           <img
             src={preview}
             alt=""
@@ -841,11 +843,13 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home' }: 
           />
         )}
 
-        <ul className={`text-left inline-block text-purple-100 text-sm space-y-2 ${landing ? 'order-last mt-6 mb-0 md:mt-0 md:mb-8 self-center' : 'mb-8'}`}>
-          {offer.bullets.map((item, i) => (
-            <li key={i} className="flex items-start gap-2">{item}</li>
-          ))}
-        </ul>
+        {!inline && (
+          <ul className={`text-left inline-block text-purple-100 text-sm space-y-2 ${landing ? 'order-last mt-6 mb-0 md:mt-0 md:mb-8 self-center' : 'mb-8'}`}>
+            {offer.bullets.map((item, i) => (
+              <li key={i} className="flex items-start gap-2">{item}</li>
+            ))}
+          </ul>
+        )}
 
         {status === 'submitted' ? (
           <div className="bg-white/20 rounded-2xl p-6 text-white" role="status" aria-live="polite">
@@ -910,7 +914,7 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home' }: 
             onFocus={onFormStart}
             action={SUBSCRIBE_ENDPOINT}
             method="post"
-            className="flex flex-col gap-3 max-w-md mx-auto"
+            className={`flex flex-col gap-3 mx-auto ${inline ? 'max-w-lg' : 'max-w-md'}`}
           >
             {/* Native-fallback fields: if the form is submitted before React
                 hydrates (no onSubmit yet), the browser posts these directly to

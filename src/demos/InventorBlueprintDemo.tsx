@@ -1,5 +1,5 @@
 // Inventor's Blueprint (Activity Studio). Pairs with Heidi's Journey to Mastery: Heidi
-// dreams of solar cars and a robot to clean the lake, but her grandfather Anders first
+// dreams of solar cars and a robot to clean the lake, but Master Anders first
 // hands her a broom. Dream up an invention, then list the small skills to learn first,
 // and print it as a blueprint card with a box to draw the invention.
 import { useState } from 'react';
@@ -26,7 +26,7 @@ const TRANSLATIONS = {
     helps: { planet: 'The planet', animals: 'Animals', family: 'My family', school: 'School', play: 'Play', town: 'My town' },
     mats: { wood: 'Wood', metal: 'Metal', gears: 'Gears', wheels: 'Wheels', string: 'String', solar: 'Solar panel', paper: 'Paper', recycled: 'Recycled bits' },
     matsCount: (n: number) => `${n} of ${MAX_MATERIALS} materials picked.`, matsFull: `You already picked ${MAX_MATERIALS}. Tap one to take it off first.`,
-    step2: 'The first cubes', step2Intro: 'Heidi expected gears and tools, but Grandpa Anders handed her a broom. She swept, sorted parts, watched and asked. Mira’s first task was a thousand plain cubes. Big inventions start with small skills. Which three would you learn first?',
+    step2: 'The first cubes', step2Intro: 'Heidi expected gears and tools, but Master Anders handed her a broom. She swept, sorted parts, watched and asked. Mira’s first task was a thousand plain cubes. Big inventions start with small skills. Which three would you learn first?',
     skillLabel: (n: number) => `Skill ${n}`, skillPh: ['measure carefully', 'saw a straight line', 'test and try again'],
     cardLabel: 'Printable inventor’s blueprint', blueprint: 'Blueprint', unnamed: 'My invention', helpsLabel: 'It helps:', madeOf: 'Made of:', draw: 'Draw your invention here', before: 'Before I build:', blank: '________',
   },
@@ -37,7 +37,7 @@ const TRANSLATIONS = {
     helps: { planet: 'Al planeta', animals: 'A los animales', family: 'A mi familia', school: 'En la escuela', play: 'Para jugar', town: 'A mi pueblo' },
     mats: { wood: 'Madera', metal: 'Metal', gears: 'Engranajes', wheels: 'Ruedas', string: 'Cuerda', solar: 'Panel solar', paper: 'Papel', recycled: 'Piezas recicladas' },
     matsCount: (n: number) => `${n} de ${MAX_MATERIALS} materiales elegidos.`, matsFull: `Ya elegiste ${MAX_MATERIALS}. Toca uno para quitarlo primero.`,
-    step2: 'Los primeros cubos', step2Intro: 'Heidi esperaba engranajes y herramientas, pero el abuelo Anders le dio una escoba. Barrió, clasificó piezas, observó y preguntó. La primera tarea de Mira fueron mil cubos simples. Los grandes inventos empiezan con pequeñas habilidades. ¿Cuáles tres aprenderías primero?',
+    step2: 'Los primeros cubos', step2Intro: 'Heidi esperaba engranajes y herramientas, pero el maestro Anders le dio una escoba. Barrió, clasificó piezas, observó y preguntó. La primera tarea de Mira fueron mil cubos simples. Los grandes inventos empiezan con pequeñas habilidades. ¿Cuáles tres aprenderías primero?',
     skillLabel: (n: number) => `Habilidad ${n}`, skillPh: ['medir con cuidado', 'serrar en línea recta', 'probar y volver a intentar'],
     cardLabel: 'Plano del inventor imprimible', blueprint: 'Plano', unnamed: 'Mi invento', helpsLabel: 'Ayuda:', madeOf: 'Hecho de:', draw: 'Dibuja tu invento aquí', before: 'Antes de construir:', blank: '________',
   },
@@ -48,7 +48,7 @@ const TRANSLATIONS = {
     helps: { planet: 'La planète', animals: 'Les animaux', family: 'Ma famille', school: 'L’école', play: 'Le jeu', town: 'Ma ville' },
     mats: { wood: 'Bois', metal: 'Métal', gears: 'Engrenages', wheels: 'Roues', string: 'Ficelle', solar: 'Panneau solaire', paper: 'Papier', recycled: 'Objets recyclés' },
     matsCount: (n: number) => `${n} matériau${n > 1 ? 'x' : ''} sur ${MAX_MATERIALS}.`, matsFull: `Tu en as déjà choisi ${MAX_MATERIALS}. Touches-en un pour l’enlever d’abord.`,
-    step2: 'Les premiers cubes', step2Intro: 'Heidi s’attendait à des engrenages et à des outils, mais grand-père Anders lui a tendu un balai. Elle a balayé, trié les pièces, observé et posé des questions. La première tâche de Mira, c’était mille cubes tout simples. Les grandes inventions commencent par de petits savoir-faire. Lesquels apprendrais-tu en premier ?',
+    step2: 'Les premiers cubes', step2Intro: 'Heidi s’attendait à des engrenages et à des outils, mais maître Anders lui a tendu un balai. Elle a balayé, trié les pièces, observé et posé des questions. La première tâche de Mira, c’était mille cubes tout simples. Les grandes inventions commencent par de petits savoir-faire. Lesquels apprendrais-tu en premier ?',
     skillLabel: (n: number) => `Savoir-faire ${n}`, skillPh: ['mesurer avec soin', 'scier bien droit', 'tester et réessayer'],
     cardLabel: 'Plan de l’inventeur à imprimer', blueprint: 'Plan', unnamed: 'Mon invention', helpsLabel: 'Elle aide :', madeOf: 'Faite de :', draw: 'Dessine ton invention ici', before: 'Avant de construire :', blank: '________',
   },

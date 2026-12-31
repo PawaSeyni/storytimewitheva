@@ -134,7 +134,7 @@ Children drag 4-6 scenes into story order, then print them as cards. Each card i
 | *Leo and the Wolf* | Leo's first job as a shepherd · "WOLF!" and the villagers come running · he does it again · they stop coming · yellow eyes at the edge of the forest |
 | *Russet the Fox Learns a Lesson* | Russet is sure he's the cleverest · his mother warns him about the dogs and the fence · he barely listens · the night the wire wraps around his leg |
 | *A Little Boat's Big Wish* | The boat on the shelf, dreaming of the ocean · the boy carries it to a puddle · the frog · the turtle · the goldfish · the duckling |
-| *Heidi's Journey to Mastery* | Heidi dreams of inventions · she arrives at Grandpa Anders's workshop · he hands her a broom · she sweeps · she sorts parts · she watches and asks |
+| *Heidi's Journey to Mastery* | Heidi dreams of inventions · she arrives at Master Anders's workshop · he hands her a broom · she sweeps · she sorts parts · she watches and asks |
 | *The Cloud Collector* | Grandpa Chen gives Luna a net and a jar · Luna in the meadow · the cumulus out of reach · the cirrus high above · letting the clouds stay |
 | *The Little Mapmaker* | Maya draws maps of her room, the kitchen and the yard · Pepper beside her · she draws a castle · it's there in the tall grass · a river in a crack in the sidewalk |
 | *Pawa and the Little Rainbow Cloud* | Cirro after the storm, heavy and sad · he thinks his tears only make a mess · Pawa the Sun · rain meets light · the rainbow |

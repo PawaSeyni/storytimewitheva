@@ -490,18 +490,18 @@ export default function StoryBuilderDemo() {
         {ELEMENTS_LIST.map((element) => (
           <Card
             key={element}
-            className="bg-linear-to-br from-yellow-100 to-orange-100 border-4 border-orange-300 p-6 hover:-translate-y-1 transition-all"
+            className="bg-linear-to-br from-yellow-100 to-orange-100 border-4 border-orange-300 p-4 sm:p-6 hover:-translate-y-1 transition-all"
           >
-            <div className="flex items-center justify-between mb-4">
-              <div className="text-lg font-bold text-gray-800 flex items-center gap-2">
+            <div className="flex items-center justify-between gap-2 mb-4">
+              <div className="min-w-0 text-lg font-bold text-gray-800 flex items-center gap-2">
                 <span className="text-2xl">{ICONS[element]}</span>
-                {t.labels[element]}
+                <span className="min-w-0 hyphens-auto wrap-break-word">{t.labels[element]}</span>
               </div>
               <Button
                 onClick={() => rollDice(element)}
                 disabled={isRollingAll || rollingElement !== null}
                 variant="outline"
-                className={`w-14 h-14 p-0 rounded-xl border-2 border-gray-800 text-3xl hover:bg-yellow-200 hover:rotate-12 transition-all ${
+                className={`shrink-0 w-14 h-14 p-0 rounded-xl border-2 border-gray-800 text-3xl hover:bg-yellow-200 hover:rotate-12 transition-all ${
                   rollingElement === element ? 'animate-spin' : ''
                 }`}
               >
@@ -538,10 +538,12 @@ export default function StoryBuilderDemo() {
       </div>
 
       <div className="text-center mb-6">
+        {/* The Spanish and French labels are wider than a phone: let them wrap. The base
+            Button sets nowrap and a fixed height, and class order cannot override it. */}
         <Button
           onClick={rollAllDice}
           disabled={rollingElement !== null || isRollingAll}
-          className="bg-linear-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-bold text-xl px-12 py-8 rounded-full shadow-2xl"
+          className="bg-linear-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-bold text-xl max-w-full h-auto! min-h-16 whitespace-normal! text-balance px-6 sm:px-12 py-4 rounded-full shadow-2xl"
         >
           {t.rollAll}
         </Button>

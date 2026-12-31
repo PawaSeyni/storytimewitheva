@@ -1,10 +1,10 @@
 import { Fragment, use, useMemo } from 'react';
-import { useParams } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom';
 import { Link } from '../components/LocalizedLink';
 import Seo from '../components/Seo';
 import JsonLd from '../components/JsonLd';
 import Breadcrumbs, { breadcrumbSchema } from '../components/Breadcrumbs';
-import EmailSignup from '../components/EmailSignup';
+import EmailSignup, { isKnownMagnet } from '../components/EmailSignup';
 import GuideLinks from '../components/GuideLinks';
 import GuideNextStep from '../components/GuideNextStep';
 import ReadAloudButton from '../components/ReadAloudButton';
@@ -84,9 +84,9 @@ function renderBody(parts: BodyPart[]) {
   );
 }
 
-// `insertAfter` places `insert` after that section (0-based), so the compact next step can
-// sit part-way through the body rather than only at the end.
-function Sections({ sections, insertAfter = -1, insert }: { sections: Section[]; insertAfter?: number; insert?: React.ReactNode }) {
+// `after` returns what follows a section (0-based), so the signup and the compact next step
+// can sit part-way through the body rather than only at the end.
+function Sections({ sections, after }: { sections: Section[]; after: (i: number) => React.ReactNode }) {
   return (
     <>
       {sections.map((s, i) => (
@@ -95,7 +95,7 @@ function Sections({ sections, insertAfter = -1, insert }: { sections: Section[];
             <h2 className="text-xl font-bold text-gray-800 mb-2">{s.title}</h2>
             <p>{renderBody(s.body)}</p>
           </section>
-          {i === insertAfter && insert}
+          {after(i)}
         </Fragment>
       ))}
     </>
@@ -104,6 +104,7 @@ function Sections({ sections, insertAfter = -1, insert }: { sections: Section[];
 
 export default function Article() {
   const { slug = '' } = useParams<{ slug: string }>();
+  const { search } = useLocation();
   const { language } = useLanguage();
   const t = useTranslation(TRANSLATIONS);
 
@@ -158,7 +159,20 @@ export default function Article() {
   const nSections = body.sections?.length ?? 0;
   const nTotal = nSections + (body.choices?.length ?? 0);
   const midAt = Math.max(0, Math.round(nTotal * 0.4) - 1);
-  const midStep = <GuideNextStep slug={slug} variant="compact" />;
+
+  // The signup follows the FIRST section and offers this guide's own printable (2026-12-28).
+  // At the foot of the page, 79% of the way down, 1 of 45 readers of the most-read guide saw
+  // it in a month: the average reader stops at 42%. A `?lm=` deep link still wins.
+  const lmParam = new URLSearchParams(search).get('lm') ?? undefined;
+  const printable = (resource.relatedResourceIds ?? [])
+    .map((id) => resources.find((r) => r.id === id)?.slug)
+    .find(isKnownMagnet);
+  const afterSection = (n: number) => (
+    <>
+      {n === 0 && <EmailSignup key={slug} inline placement="resources" magnet={isKnownMagnet(lmParam) ? lmParam : printable} />}
+      {n === midAt && <GuideNextStep slug={slug} variant="compact" />}
+    </>
+  );
 
   return (
     <main className="py-8 px-4">
@@ -195,8 +209,8 @@ export default function Article() {
           </header>
 
           <div className="space-y-6 text-gray-700 leading-relaxed">
-            {body.sections && <Sections sections={body.sections} insertAfter={midAt} insert={midStep} />}
-            {body.choices && <Sections sections={body.choices} insertAfter={midAt - nSections} insert={midStep} />}
+            {body.sections && <Sections sections={body.sections} after={afterSection} />}
+            {body.choices && <Sections sections={body.choices} after={(i) => afterSection(nSections + i)} />}
             {body.skip && (
               <section>
                 <h2 className="text-xl font-bold text-gray-800 mb-2">{body.skip.title}</h2>
@@ -235,8 +249,6 @@ export default function Article() {
           </p>
         </nav>
       </div>
-
-      <EmailSignup placement="resources" />
     </main>
   );
 }

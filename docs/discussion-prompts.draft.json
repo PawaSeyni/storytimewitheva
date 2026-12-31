@@ -375,9 +375,9 @@
     {
       "stage": "during",
       "prompt": {
-        "en": "Her grandfather hands her a broom instead of tools. Does that seem fair to you?",
-        "fr": "Son grand-père lui tend un balai au lieu d'outils. Cela te semble-t-il juste ?",
-        "es": "Su abuelo le da una escoba en vez de herramientas. ¿Te parece justo?"
+        "en": "Master Anders hands her a broom instead of tools. Does that seem fair to you?",
+        "fr": "Maître Anders lui tend un balai au lieu d'outils. Cela te semble-t-il juste ?",
+        "es": "El maestro Anders le da una escoba en vez de herramientas. ¿Te parece justo?"
       }
     },
     {

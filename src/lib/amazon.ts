@@ -14,9 +14,11 @@ export const AMAZON_ASSOCIATE_TAG = 'storytimewi20-20';
 export const withAffiliateTag = (url: string): string =>
   AMAZON_ASSOCIATE_TAG ? `${url}${url.includes('?') ? '&' : '?'}tag=${AMAZON_ASSOCIATE_TAG}` : url;
 
-/** Product link for an ASIN, with the affiliate tag. */
-export const amazonDp = (asin: string): string =>
-  withAffiliateTag(`https://www.amazon.com/dp/${asin}`);
+/** Product link for an ASIN. The configured Associates tag is for Amazon.com. */
+export const amazonDp = (asin: string, marketplace: 'com' | 'es' | 'fr' = 'com'): string => {
+  const url = `https://www.amazon.${marketplace}/dp/${asin}`;
+  return marketplace === 'com' ? withAffiliateTag(url) : url;
+};
 
 /** Eva's Amazon author/storefront page, with the affiliate tag. */
 export const AMAZON_AUTHOR_URL = withAffiliateTag('https://www.amazon.com/author/evagallo');
