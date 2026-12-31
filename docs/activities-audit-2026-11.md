@@ -641,3 +641,15 @@ All 20 kit pages (`/[lang]/free/<book>-companion/`) were opened in English, Span
 | Desktop 1366 × 800 | 0 of 60 (unchanged) | 981 px |
 
 On desktop the form still starts below the fold (the blurb and the 320 px cover come first); a two-column layout there is a possible follow-up.
+
+### Pass 30: kit pages, two columns on desktop
+
+The desktop half of pass 29. From 1024 px wide, a landing page with a product shot now puts the shot (up to 384 px) on the left and the title, blurb and form on the right, with the "what's inside" list under the form. Phones, tablets under 1024 px, landing pages without a shot and every other signup placement are unchanged. Measured on the built site, 20 kits in three languages:
+
+| Screen | Button above the fold | Lowest button bottom |
+|---|---|---|
+| 1366 × 640 (a small laptop, minus browser bars) | 60 of 60 (was 0) | 489 px (was 981) |
+| 1024 × 768 | 60 of 60 | 489 px |
+| 1920 × 950 | 60 of 60 | 489 px |
+
+The other 12 landing pages with a shot (flashcards, bundle, starter kit, unit packs and so on) get the same layout, with the button at 393 to 489 px. `tests/e2e/landing-form-fold.spec.ts` keeps the button on the first screen on a phone and a laptop, and the shot inside its band.

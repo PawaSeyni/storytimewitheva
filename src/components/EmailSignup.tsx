@@ -708,6 +708,8 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
   const offer = magnet.copy[language] ?? magnet.copy.en;
   const preview = magnet.previewFor?.[language] ?? magnet.preview;
   const landing = placement === 'landing';
+  // Landing page with a product shot: two columns from `lg` up (cover left, offer and form right).
+  const split = landing && focused && Boolean(preview);
   const successRef = useRef<HTMLParagraphElement>(null);
   const sectionRef = useRef<HTMLElement>(null);
   const hpRef = useRef<HTMLInputElement>(null); // honeypot; real users never fill it
@@ -809,16 +811,18 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
   };
 
   return (
-    <section ref={sectionRef} id="email-signup" data-signup-inline={inline || undefined} className={`scroll-mt-24 bg-linear-to-r from-purple-600 via-purple-700 to-pink-600 ${inline ? 'rounded-3xl px-5 py-7 sm:px-8' : landing ? 'px-4 py-6 md:py-16' : 'py-16 px-4'}`}>
+    <section ref={sectionRef} id="email-signup" data-signup-inline={inline || undefined} className={`scroll-mt-24 bg-linear-to-r from-purple-600 via-purple-700 to-pink-600 ${inline ? 'rounded-3xl px-5 py-7 sm:px-8' : landing ? `px-4 py-6 md:py-16 ${split ? 'lg:py-12' : ''}` : 'py-16 px-4'}`}>
       {/* On a /free/ landing page on a phone, the form has to be on the first screen (kit-page
           check 2026-12-16: it started 930 to 1,013 px down an 839 px screen). There, the gift
           icon is hidden, the title and cover shrink, and the bullets move below the form with
-          CSS order; desktop and the other placements are unchanged. */}
-      <div className={`max-w-2xl mx-auto text-center ${landing ? 'flex flex-col md:block' : ''}`}>
+          CSS order. From 1024 px the cover sits beside the form (`split`): it is taken out of
+          the flow so its height can't push the form down. Tablets and the other placements
+          keep the single centred column. */}
+      <div className={`max-w-2xl mx-auto text-center ${landing ? 'flex flex-col md:block' : ''} ${split ? 'lg:flex lg:relative lg:max-w-5xl lg:min-h-96 lg:pl-108 lg:text-left' : ''}`}>
         {!inline && showContext && CONTEXT_LINE[placement][language] && (
           <p className="text-purple-100 text-sm font-semibold mb-3" data-signup-context={placement}>{CONTEXT_LINE[placement][language]}</p>
         )}
-        {!inline && <div className={`text-5xl mb-4 ${landing ? 'hidden md:block' : ''}`}>🎁</div>}
+        {!inline && <div className={`text-5xl mb-4 ${landing ? 'hidden md:block' : ''} ${split ? 'lg:hidden' : ''}`}>🎁</div>}
         {/* Headline/blurb/bullets/CTA all come from the resolved magnet's copy
             (`offer`). On a `?lm=` deep link that's the requested magnet; with no
             `?lm=` it's DEFAULT_MAGNET (the bundle) — so the organic homepage
@@ -839,12 +843,12 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
             height={magnet.previewFor ? COVER_DIMS.h : PREVIEW_DIMS[preview]?.h ?? 639}
             loading="eager"
             decoding="async"
-            className={`mx-auto rounded-2xl shadow-2xl ring-1 ring-white/20 ${landing ? 'mb-4 md:mb-6 w-36 md:w-80 [@media(max-height:700px)]:order-last [@media(max-height:700px)]:mt-6 md:[@media(max-height:700px)]:order-none md:[@media(max-height:700px)]:mt-0' : 'mb-6 w-64 md:w-80'}`}
+            className={`mx-auto rounded-2xl shadow-2xl ring-1 ring-white/20 ${landing ? 'mb-4 md:mb-6 w-36 md:w-80 [@media(max-height:700px)]:order-last [@media(max-height:700px)]:mt-6 md:[@media(max-height:700px)]:order-none md:[@media(max-height:700px)]:mt-0 lg:absolute lg:left-48 lg:-translate-x-1/2 lg:top-0 lg:mb-0 lg:w-auto lg:max-w-96 lg:max-h-96' : 'mb-6 w-64 md:w-80'}`}
           />
         )}
 
         {!inline && (
-          <ul className={`text-left inline-block text-purple-100 text-sm space-y-2 ${landing ? 'order-last mt-6 mb-0 md:mt-0 md:mb-8 self-center' : 'mb-8'}`}>
+          <ul className={`text-left inline-block text-purple-100 text-sm space-y-2 ${landing ? 'order-last mt-6 mb-0 md:mt-0 md:mb-8 self-center' : 'mb-8'} ${split ? 'lg:mt-6 lg:mb-0 lg:self-start' : ''}`}>
             {offer.bullets.map((item, i) => (
               <li key={i} className="flex items-start gap-2">{item}</li>
             ))}
@@ -914,7 +918,7 @@ export default function EmailSignup({ magnet: magnetSlug, placement = 'home', in
             onFocus={onFormStart}
             action={SUBSCRIBE_ENDPOINT}
             method="post"
-            className={`flex flex-col gap-3 mx-auto ${inline ? 'max-w-lg' : 'max-w-md'}`}
+            className={`flex flex-col gap-3 mx-auto ${inline ? 'max-w-lg' : 'max-w-md'} ${split ? 'lg:mx-0 lg:w-full lg:max-w-lg' : ''}`}
           >
             {/* Native-fallback fields: if the form is submitted before React
                 hydrates (no onSubmit yet), the browser posts these directly to
